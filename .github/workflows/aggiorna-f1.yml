@@ -2,7 +2,7 @@ name: Aggiorna Dati F1
 
 on:
   schedule:
-    - cron: '0 8 * * 1'
+    - cron: '0 7 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,14 +24,20 @@ jobs:
       - name: Fetch latest F1 standings
         run: node scripts/fetch-f1.js
 
+      - name: Update editorial news via Gemini
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/aggiorna-notizie.js
+
       - name: Commit and push if changed
         run: |
-          if git diff --quiet data/stagione-2026.json; then
-            echo "Nessuna modifica a data/stagione-2026.json"
+          if git diff --quiet data/stagione-2026.json data/notizie.json; then
+            echo "Nessuna modifica ai file JSON"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stagione-2026.json
-          git commit -m "chore(data): aggiorna classifica F1 2026"
+          git add data/stagione-2026.json data/notizie.json
+          git commit -m "chore(data): aggiorna classifica e notizie F1"
           git push

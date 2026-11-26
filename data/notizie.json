@@ -1,0 +1,51 @@
+{
+  "data_aggiornamento": "26 Novembre 2026",
+  "hero": {
+    "kicker": "REPORT · GP DI SAN PAOLO (08 NOVEMBRE 2026)",
+    "titolo": "Capolavoro di Hamilton sotto il diluvio di Interlagos",
+    "riassunto": "Una gara epica sul bagnato consegna a Lewis Hamilton e alla Ferrari la seconda vittoria stagionale: battuto Max Verstappen dopo un duello serrato. Kimi Antonelli chiude 4°, mentre la lotta per il 2° posto mondiale si riduce a soli due punti.",
+    "tempo_lettura": "8 MIN DI LETTURA",
+    "tema": "ferrari",
+    "fonte_url": "stagione-2026.html"
+  },
+  "piu_letti": [
+    {
+      "titolo": "Hamilton trionfa a Interlagos sotto il diluvio",
+      "fonte_url": "stagione-2026.html"
+    },
+    {
+      "titolo": "Antonelli è campione del mondo a 20 anni",
+      "fonte_url": "Ultime%20stagioni.html"
+    },
+    {
+      "titolo": "Come cambia la Formula 1 nel 2026",
+      "fonte_url": "La%20nuova%20F1.html"
+    }
+  ],
+  "dal_paddock": [
+    {
+      "categoria": "NOTIZIE",
+      "data": "09 NOVEMBRE 2026",
+      "titolo": "GP San Paolo: Hamilton trionfa sul bagnato, Verstappen 2°",
+      "riassunto": "La Ferrari sbanca Interlagos: Hamilton vince una gara spettacolare e si porta a soli due punti da Verstappen nella lotta per il vice-campionato.",
+      "tema": "ferrari",
+      "fonte_url": "stagione-2026.html"
+    },
+    {
+      "categoria": "NOTIZIE",
+      "data": "07 NOVEMBRE 2026",
+      "titolo": "Sprint Race Interlagos: zampata Norris per la McLaren",
+      "riassunto": "Lando Norris vince la mini-gara del sabato resistendo agli attacchi di Verstappen e Leclerc: punti d'oro per il Mondiale Costruttori.",
+      "tema": "mclaren",
+      "fonte_url": "Calendario%202026.html"
+    },
+    {
+      "categoria": "STORIA",
+      "data": "02 NOVEMBRE 2026",
+      "titolo": "Antonelli nella storia: campione del mondo a 20 anni",
+      "riassunto": "Il talento bolognese è il più giovane iridato di sempre e riporta il titolo piloti in Italia dopo 73 anni di attesa dal trionfo di Ascari.",
+      "tema": "mercedes",
+      "fonte_url": "Ultime%20stagioni.html"
+    }
+  ]
+}
