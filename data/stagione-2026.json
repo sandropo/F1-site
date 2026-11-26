@@ -212,20 +212,20 @@
   "classifica_piloti": [
     {
       "pos": 1,
-      "pilota": "A. K. Antonelli (Campione)",
+      "pilota": "A. K. Antonelli",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 392,
-      "vittorie": 7,
-      "podi": 15,
-      "pole": 8
+      "punti": 402,
+      "vittorie": 9,
+      "podi": 0,
+      "pole": 0
     },
     {
       "pos": 2,
       "pilota": "M. Verstappen",
       "team": "Red Bull",
       "colore": "#3671C6",
-      "punti": 279,
+      "punti": 304,
       "vittorie": 4,
       "podi": 11,
       "pole": 5
@@ -235,8 +235,8 @@
       "pilota": "L. Hamilton",
       "team": "Ferrari",
       "colore": "#E80020",
-      "punti": 277,
-      "vittorie": 2,
+      "punti": 267,
+      "vittorie": 1,
       "podi": 10,
       "pole": 3
     },
@@ -245,30 +245,70 @@
       "pilota": "G. Russell",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 265,
-      "vittorie": 2,
+      "punti": 264,
+      "vittorie": 3,
       "podi": 9,
       "pole": 2
     },
     {
       "pos": 5,
+      "pilota": "L. Norris",
+      "team": "McLaren",
+      "colore": "#FF8000",
+      "punti": 264,
+      "vittorie": 3,
+      "podi": 8,
+      "pole": 2
+    },
+    {
+      "pos": 6,
       "pilota": "C. Leclerc",
       "team": "Ferrari",
       "colore": "#E80020",
-      "punti": 255,
-      "vittorie": 2,
+      "punti": 250,
+      "vittorie": 1,
       "podi": 8,
       "pole": 3
     },
     {
-      "pos": 6,
-      "pilota": "L. Norris",
+      "pos": 7,
+      "pilota": "O. Piastri",
       "team": "McLaren",
       "colore": "#FF8000",
-      "punti": 236,
-      "vittorie": 4,
-      "podi": 8,
-      "pole": 2
+      "punti": 167,
+      "vittorie": 0,
+      "podi": 0,
+      "pole": 0
+    },
+    {
+      "pos": 8,
+      "pilota": "I. Hadjar",
+      "team": "Red Bull",
+      "colore": "#3671C6",
+      "punti": 122,
+      "vittorie": 0,
+      "podi": 0,
+      "pole": 0
+    },
+    {
+      "pos": 9,
+      "pilota": "L. Lawson",
+      "team": "RB",
+      "colore": "#6692FF",
+      "punti": 89,
+      "vittorie": 0,
+      "podi": 0,
+      "pole": 0
+    },
+    {
+      "pos": 10,
+      "pilota": "P. Gasly",
+      "team": "Alpine",
+      "colore": "#0093CC",
+      "punti": 52,
+      "vittorie": 0,
+      "podi": 0,
+      "pole": 0
     }
   ],
   "ultimo_risultato_ufficiale": {
