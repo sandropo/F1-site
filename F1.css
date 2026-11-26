@@ -5270,3 +5270,16 @@ body:not(.home-page) .season-table-scroll > table {
     text-align: left;
   }
 }
+.pronostici-section { margin-top: 28px; }
+.pronostici-rules, .pronostici-status { color: var(--home-muted); line-height: 1.6; }
+.pronostici-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.pronostico-card { min-width: 0; padding: 18px; border: 1px solid var(--home-border); border-radius: 6px; background: var(--home-surface); color: var(--home-text); }
+.pronostico-card h3 { margin: 0 0 8px; }
+.pronostico-state { color: var(--home-red); font-weight: 700; }
+.pronostico-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pronostico-form label { align-self: end; color: var(--home-muted); font-size: 13px; }
+.pronostico-form select, .pronostico-form button { min-width: 0; min-height: 44px; padding: 8px; border: 1px solid var(--home-border); border-radius: 4px; background: var(--home-bg); color: var(--home-text); font: inherit; }
+.pronostico-form select:focus-visible, .pronostico-form button:focus-visible { outline: 3px solid var(--home-red); outline-offset: 2px; }
+.pronostico-form button { cursor: pointer; }
+.pronostico-form button[type="submit"] { background: var(--home-red); color: #fff; border-color: var(--home-red); }
+@media (max-width: 480px) { .pronostico-card { padding: 14px; } .pronostico-form { grid-template-columns: 1fr; } }

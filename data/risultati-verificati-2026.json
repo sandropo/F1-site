@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "descrizione": "Risultati usati per il punteggio pronostici. Una gara assegna punti solo se verificato è true e podio, poleman e giroVeloce sono completi. Non inserire dati senza verifica da fonte ufficiale.",
+  "fonte_regola": "FIA / Formula 1: risultati ufficiali della sessione",
+  "gare": {}
+}
