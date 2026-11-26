@@ -25,6 +25,7 @@ jobs:
         run: node scripts/fetch-f1.js
 
       - name: Update editorial news via Gemini
+        if: always()
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

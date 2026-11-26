@@ -71,11 +71,24 @@ async function main() {
     }
   }
 
-  const response = await fetch(STANDINGS_URL, {
-    headers: { Accept: "application/json" }
-  });
-  if (!response.ok) {
-    throw new Error(`Errore API Jolpica/Ergast: HTTP ${response.status}`);
+  let response;
+  try {
+    response = await fetch(STANDINGS_URL, {
+      headers: {
+        "User-Agent": "ParcoChiusoF1Blog/1.0 (https://sandropo.github.io/F1-site/)",
+        Accept: "application/json"
+      },
+      signal: AbortSignal.timeout(20000)
+    });
+    if (!response.ok) {
+      console.warn(`Avviso: API Jolpica/Ergast ha risposto HTTP ${response.status}; classifica esistente mantenuta.`);
+      process.exit(0);
+      return;
+    }
+  } catch (error) {
+    console.warn(`Avviso: API Jolpica/Ergast non raggiungibile (${error.message}); classifica esistente mantenuta.`);
+    process.exit(0);
+    return;
   }
 
   const payload = await response.json();
