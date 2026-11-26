@@ -3,250 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formule minori e karting: il cammino verso la Formula 1, la scena del karting in Sicilia e a Messina con il focus su Mario Barbaro.">
-    <title>Formule minori & Karting | Parco Chiuso</title>
+    <meta name="description" content="Dalla Formula 4 alla Formula 1: guida alla piramide FIA, alle monoposto, ai format e ai talenti del vivaio.">
+    <title>Formule minori: la strada verso la F1 | Parco Chiuso</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta name="theme-color" content="#CC0000">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="media/pwa-icon-192.png">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com;">
-    <link rel="stylesheet" type="text/css" href="F1.css">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com https://runtime-api.voiceflow.com wss://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com https: data:">
+    <link rel="stylesheet" href="F1.css">
     <script src="theme.js"></script>
 </head>
-
-<body>
-    <header>
-        <a href="index.html">
-            <img src="f1_logo.png" alt="F1 Fan Blog Logo" title="Sito amatoriale non ufficiale">
+<body class="home-page">
+    <header class="home-header">
+        <a class="home-brand" href="index.html" aria-label="Parco Chiuso, homepage">
+            <img src="f1_logo.png" alt="Logo F1">
+            <span>PARCO CHIUSO</span>
         </a>
         <span class="fan-badge">FAN BLOG NON UFFICIALE</span>
-        <h1>Formule minori &amp; Karting</h1>
     </header>
-     
-    <menu>
-        <ul>
-            <li><button class="btn"><a href="index.html">Home</a></button></li>
-            <li><button class="btn"><a href="La%20nuova%20F1.html">La nuova F1</a></button></li>
-            <li><button class="btn"><a href="Calendario%202026.html">Calendario 2026</a></button></li>
-            <li><button class="btn"><a href="Albo%20d'oro.html">Albo d'oro</a></button></li>
-            <li><button class="btn"><a href="Ultime%20stagioni.html">Ultime stagioni</a></button></li>
-            <li><button class="btn"><a href="10-finali-f1.html">10 finali F1</a></button></li>
-            <li><button class="btn"><a href="Quando%20nasce.html">Quando nasce</a></button></li>
-            <li><button class="btn2"><a href="Formule%20minori.html">Formule minori</a></button></li>
+
+    <menu class="home-menu">
+        <button class="menu-toggle" type="button" aria-label="Menu di navigazione" aria-controls="primary-navigation" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+        <ul id="primary-navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="La%20nuova%20F1.html">La nuova F1</a></li>
+            <li><a href="Calendario%202026.html">Calendario 2026</a></li>
+            <li><a href="Albo%20d'oro.html">Albo d'oro</a></li>
+            <li><a href="Ultime%20stagioni.html">Ultime stagioni</a></li>
+            <li><a href="10-finali-f1.html">10 finali F1</a></li>
+            <li><a href="Quando%20nasce.html">Quando nasce</a></li>
+            <li><a href="Formule%20minori.html" aria-current="page">Formule minori</a></li>
         </ul>
     </menu>
-     
-    <article>
-        <h2>LA SCALA DEL MOTORSPORT: DAL KARTING AL SOGNO FORMULA 1</h2>
-        <h5>Il percorso formativo dei campioni attraverso categorie propedeutiche e vivai agonistici</h5>
 
-        <div class="feeder-ladder" aria-label="Percorso di crescita dal kart alla Formula 1">
-            <div class="feeder-step active-step">
-                <span class="step-tier">LIVELLO 01</span>
-                <div class="step-name">🏎️ Go-Kart</div>
-                <div class="step-age">6 – 15 anni · Basi di guida</div>
+    <main class="home-content feeder-page">
+        <section class="feeder-hero" aria-labelledby="feeder-title">
+            <div class="feeder-hero-copy">
+                <span class="eyebrow">PROPEDEUTICHE · FIA</span>
+                <h1 id="feeder-title">LA SCALATA VERSO L'OLIMPO: DALLA F4 ALLA FORMULA 1</h1>
+                <p class="feeder-deck">Ogni curva è un esame, ogni categoria un nuovo livello. Ecco come i talenti passano dalle prime monoposto al paddock più esigente del mondo.</p>
+                <p class="feeder-byline">IL PERCORSO · LE REGOLE · I PROTAGONISTI</p>
             </div>
-            <div class="feeder-step">
-                <span class="step-tier">LIVELLO 02</span>
-                <div class="step-name">Formula 4</div>
-                <div class="step-age">15+ anni · Prime monoposto</div>
-            </div>
-            <div class="feeder-step">
-                <span class="step-tier">LIVELLO 03</span>
-                <div class="step-name">FRECA</div>
-                <div class="step-age">Formula Regional Europea</div>
-            </div>
-            <div class="feeder-step">
-                <span class="step-tier">LIVELLO 04</span>
-                <div class="step-name">Formula 3</div>
-                <div class="step-age">Weekend ufficiali F1</div>
-            </div>
-            <div class="feeder-step">
-                <span class="step-tier">LIVELLO 05</span>
-                <div class="step-name">Formula 2</div>
-                <div class="step-age">Ultimo gradino pre-F1</div>
-            </div>
-            <div class="feeder-step active-step">
-                <span class="step-tier">VERTICE</span>
-                <div class="step-name">🏆 Formula 1</div>
-                <div class="step-age">Mondiale FIA ufficiale</div>
-            </div>
-        </div>
+            <figure class="feeder-hero-image">
+                <img src="kimi-antonelli-campione-2026.png" alt="Andrea Kimi Antonelli festeggia il titolo mondiale di Formula 1 2026" loading="lazy" decoding="async">
+                <figcaption>Dal vivaio alla ribalta mondiale: il percorso non è mai una linea retta.</figcaption>
+            </figure>
+        </section>
 
-        <img src="copertina-top-10-piloti-formula-2020.png" alt="Monoposto di Formula 2 in pista" style="width:100%; max-width:650px;">
-        
-        <p>La Formula 1 rappresenta l'apice insuperabile dell'automobilismo sportivo, il traguardo a cui aspira ogni pilota sin dai primi giri di pista. Raggiungere quel cockpit richiede un mix irripetibile di talento naturale, rigore fisico, solidità psicologica e un percorso di apprendimento metodico. Nessun fuoriclasse nasce già pronto per gestire i 1.000 cavalli e le forze laterali di oltre 5G di una Formula 1: la quasi totalità della griglia contemporanea ha iniziato a calcare l'asfalto da giovanissima a bordo di un go-kart.</p>
-        
-        <p>Il karting è universalmente riconosciuto come la vera università della velocità. In questi telai essenziali, privi di sospensioni e di qualsiasi ausilio elettronico, i piloti sviluppano la sensibilità cinestetica, imparano a percepire i limiti di aderenza attraverso il sedile e il volante, e affinano la gestione micrometrica di traiettorie, frenate e usura delle coperture. Dopo la gavetta nel karting, il salto sulle monoposto a ruote scoperte mette alla prova la capacità di adattarsi a carichi aerodinamici crescenti, a power unit sofisticate e al dialogo costante con gli ingegneri di pista.</p>
-
-        <h2>FORMULA 2 E FORMULA 3: L'ANTICAMERA DEL CIRCOLO IRIDATO</h2>
-        <p>Le categorie internazionali propedeutiche — coordinate dalla FIA nei medesimi weekend dei Gran Premi iridati — costituiscono l'osservatorio privilegiato degli scout delle squadre di Formula 1. La Formula 3 e la Formula 2 garantiscono vetture identiche per tutti i concorrenti, mettendo in luce il valore puro del pilota. Format di gara serrati, con gare Sprint e Feature Race a griglie invertite, abituano i giovani alla pressione psicologica, alla gestione oculata del set di pneumatici Pirelli e a strategie di gara imprevedibili.</p>
-        
-        <p>I recenti campioni testimoniano l'efficacia di questa filiera: <strong>George Russell</strong> (vincitore F2 nel 2018), <strong>Oscar Piastri</strong> (dominatore F3 e F2 al debutto nel 2020-2021), <strong>Oliver Bearman</strong> e <strong>Andrea Kimi Antonelli</strong> (campione del mondo di Formula 1 2026 a soli vent'anni dopo una folgorante ascesa da kart e formule regionali) sono l'esempio tangibile di come la disciplina maturata nei campionati minori rappresenti il vero passaporto per il successo.</p>
-
-        <div class="karting-hub" id="karting-section">
-            <span class="karting-tag">🏁 LA BASE DELLA PIRAMIDE · CAMPIONATI NAZIONALI</span>
-            <h2 style="border-left: 4px solid var(--page-red); padding-left: 12px; margin-top: 10px;">IL KARTING: DOVE NASCONO I VERI CAMPIONI</h2>
-            
-            <p>Ogni leggenda del motorsport moderno ha forgiato il proprio istinto competitivo a pochi centimetri dall'asfalto. Ayrton Senna considerava il kart la forma più pura di competizione, Lewis Hamilton e Michael Schumacher hanno mosso i primi passi rispettivamente a 8 e 4 anni, Max Verstappen ha affinato il suo stile di guida implacabile sui tracciati europei di karting, e l'italiano Andrea Kimi Antonelli ha conquistato titoli continentali ed europei kart CIK-FIA prima di intraprendere la marcia trionfale verso l'iride di F1.</p>
-
-            <p>In Italia, la federazione <strong>ACI Sport</strong> presidia e struttura il Campionato Italiano Karting attraverso categorie rigorosamente suddivise per fasce d'età e specifiche motoristiche: dalla <em>Mini Gr.3</em> (dedicata ai talenti tra i 6 e i 10 anni) alle classi internazionali <em>OK-Junior</em> e <em>OK Senior</em>, fino alla prestigiosa categoria <em>KZ / KZ2</em> a 6 marce con frizione manuale, autentico banco di prova per precisione di guida e reattività fisica.</p>
-
-            <h3 style="margin-top: 24px; color: var(--page-red);">🌊 LA SCENA KARTISTICA NELLO STRETTO: IL KARTODROMO DI MESSINA</h3>
-            
-            <p>Nel panorama del motorsport siciliano e del Mezzogiorno, la provincia di Messina vanta una tradizione agonistica viva e profondamente radicata. Il centro nevralgico di questa passione è rappresentato dal <strong>Kartodromo di Messina</strong> e dalle attività promosse dal <strong>Karting Club Messina</strong>, sotto la guida instancabile del presidente <strong>Duilio Petrullo</strong>. La struttura costituisce un polo fondamentale per la crescita e l'avviamento dei giovani piloti dello Stretto, offrendo un palcoscenico federale e amatoriale di primo piano.</p>
-
-            <div class="track-spec-grid">
-                <div class="track-spec-card">
-                    <h4>CIRCUITO CITTADINO</h4>
-                    <p>Tracciato selettivo che alterna tratti veloci, tornanti da staccata decisa e chicane tecniche che esaltano il bilanciamento del telaio.</p>
+        <section class="feeder-section" aria-labelledby="pyramid-title">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">UN GRADINO ALLA VOLTA</span>
+                    <h2 id="pyramid-title">La piramide delle monoposto</h2>
                 </div>
-                <div class="track-spec-card">
-                    <h4>CIRCUITO UFFICIALE SWS</h4>
-                    <p>Tappa di riferimento per le Sodi W Series (SWS) internazionali, con ranking riconosciuto per le finali mondiali.</p>
-                </div>
-                <div class="track-spec-card">
-                    <h4>GARE ENDURANCE A SQUADRE</h4>
-                    <p>Teatro delle prestigiose competizioni di durata 2H e 4H Endurance, con strategie pit stop e cambi pilota in tempo reale.</p>
-                </div>
-                <div class="track-spec-card">
-                    <h4>BACINO ACI SPORT SICILIA</h4>
-                    <p>Palestra tecnica per il Campionato Regionale e la Coppa Italia di Zona (Zona Sud), per categorie monomarcia e KZN.</p>
-                </div>
+                <p class="feeder-section-intro">La progressione affina velocità, tecnica e capacità di leggere la gara: un vivaio, non una promozione automatica.</p>
             </div>
 
-            <p>Il circuito messinese ha consentito a decine di giovani appassionati e atleti locali di misurarsi in condizioni di massima sicurezza e competitività, gettando le basi per affermazioni sportive nei campionati regionali e nazionali promossi da ACI Sport Sicilia.</p>
-        </div>
+            <div class="feeder-grid">
+                <article class="feeder-card">
+                    <div class="feeder-card-top">
+                        <span class="feeder-number">01</span>
+                        <span class="feeder-level">IL PRIMO PASSO</span>
+                    </div>
+                    <h3>Formula 4 <span>/</span> F1 Academy</h3>
+                    <p class="feeder-card-lead">Dopo il kart, il debutto tra le monoposto: riferimenti nuovi, aerodinamica e bagarre ravvicinate.</p>
+                    <div class="feeder-badges">
+                        <span><b>Motore</b> 1,4 L turbo · circa 160–180 CV</span>
+                        <span><b>Weekend</b> 2–3 gare; format variabile per serie</span>
+                        <span><b>Gomme</b> Pirelli in F1 Academy e in alcune F4</span>
+                    </div>
+                    <p>La F4 è una famiglia di campionati nazionali e regionali: peso, potenza, pneumatici e calendario dipendono dal regolamento locale. La F1 Academy offre alle pilote un campionato internazionale dedicato e corre nei weekend di Formula 1.</p>
+                </article>
 
-        <div class="driver-spotlight-card">
-            <div class="driver-header-banner">
-                <div class="driver-identity">
-                    <h3>🏎️ MARIO BARBARO</h3>
-                    <p>Pilota Ufficiale Kairos Next Generation · Protagonista Karting Club Messina</p>
-                </div>
-                <span class="karting-tag" style="margin-bottom:0; background:#ffffff; color:#CC0000;">PROFILO PILOTA</span>
+                <article class="feeder-card">
+                    <div class="feeder-card-top">
+                        <span class="feeder-number">02</span>
+                        <span class="feeder-level">IL SALTO INTERNAZIONALE</span>
+                    </div>
+                    <h3>Formula 3</h3>
+                    <p class="feeder-card-lead">Una griglia compatta e un solo obiettivo: emergere nel gruppo, spesso nello stesso fine settimana della F1.</p>
+                    <div class="feeder-badges">
+                        <span><b>Motore</b> V6 3,4 L aspirato · 380 CV</span>
+                        <span><b>Weekend</b> Sprint (sabato) + Feature (domenica)</span>
+                        <span><b>Gomme</b> Pirelli</span>
+                    </div>
+                    <p>Dal 2025 la FIA F3 schiera una nuova generazione di monoposto. Il format prevede una Sprint con griglia parzialmente invertita e una Feature Race: entrambe mettono alla prova ritmo, gestione gomme e capacità di sorpasso.</p>
+                </article>
+
+                <article class="feeder-card">
+                    <div class="feeder-card-top">
+                        <span class="feeder-number">03</span>
+                        <span class="feeder-level">L'ULTIMO ESAME</span>
+                    </div>
+                    <h3>Formula 2</h3>
+                    <p class="feeder-card-lead">Il gradino più alto prima della F1: strategia, pit stop e pressione da gara lunga.</p>
+                    <div class="feeder-badges">
+                        <span><b>Motore</b> V6 3,4 L turbo · 620 hp (circa 629 CV)</span>
+                        <span><b>Weekend</b> Sprint (sabato) + Feature (domenica)</span>
+                        <span><b>Gomme</b> Pirelli</span>
+                    </div>
+                    <p>La monoposto introdotta nel 2024 è condivisa da tutte le squadre. La Sprint del sabato utilizza una griglia invertita per i primi dieci qualificati; la Feature della domenica assegna più punti e include il pit stop obbligatorio previsto dal regolamento.</p>
+                </article>
+
+                <article class="feeder-card feeder-card-license">
+                    <div class="feeder-card-top">
+                        <span class="feeder-number">04</span>
+                        <span class="feeder-level">IL PASSAPORTO FIA</span>
+                    </div>
+                    <h3>Superlicenza FIA</h3>
+                    <p class="feeder-card-lead">Il talento serve, ma per arrivare al via di un Gran Premio occorrono requisiti precisi.</p>
+                    <div class="feeder-badges">
+                        <span><b>Soglia standard</b> 40 punti nell'arco previsto</span>
+                        <span><b>Requisiti</b> Età, licenza e test regolamentari</span>
+                        <span><b>Punti</b> Risultati nelle serie riconosciute FIA</span>
+                    </div>
+                    <p>La classifica finale dei campionati eleggibili assegna punti Superlicenza. Quaranta è la soglia ordinaria per una prima licenza completa: non è un premio automatico al vincitore e non sostituisce gli altri requisiti dell'Appendice L FIA.</p>
+                </article>
             </div>
+        </section>
 
-            <div class="driver-stats-row">
-                <div class="driver-stat-box">
-                    <strong>1° ASSOLUTO</strong>
-                    <span>2H Endurance di Messina</span>
+        <section class="feeder-section" aria-labelledby="comparison-title">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">A CONFRONTO</span>
+                    <h2 id="comparison-title">Quattro categorie, un salto di prestazioni</h2>
                 </div>
-                <div class="driver-stat-box">
-                    <strong>POLE POSITION</strong>
-                    <span>Campionato Sprint SWS F1</span>
+                <p class="feeder-section-intro">Valori indicativi: cambiano con l'anno, il campionato e il regolamento tecnico.</p>
+            </div>
+            <div class="feeder-table-scroll" role="region" aria-label="Tabella comparativa delle monoposto, scorribile orizzontalmente" tabindex="0">
+                <table class="feeder-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Categoria</th>
+                            <th scope="col">Potenza</th>
+                            <th scope="col">Peso minimo</th>
+                            <th scope="col">DRS</th>
+                            <th scope="col">Punti Superlicenza al campione</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Formula 1 (2026)</th>
+                            <td>Oltre 1.000 CV¹</td>
+                            <td>770 kg</td>
+                            <td>No: aerodinamica attiva e Overtake Mode</td>
+                            <td>Non applicabile</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Formula 2</th>
+                            <td>620 hp · circa 629 CV</td>
+                            <td>Circa 793 kg²</td>
+                            <td>Sì</td>
+                            <td>40</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Formula 3</th>
+                            <td>380 hp · circa 385 CV</td>
+                            <td>Circa 722 kg³</td>
+                            <td>Sì</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Formula 4</th>
+                            <td>Circa 160–180 CV</td>
+                            <td>Variabile per campionato</td>
+                            <td>In genere no; verifica il regolamento</td>
+                            <td>Fino a 12⁴</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="feeder-table-note">¹ Potenza complessiva di picco stimata per le power unit 2026. ² Massa minima prevista dai regolamenti F2 2026, senza carburante. ³ Massa minima FIA F3 2025, senza carburante. ⁴ Massimo previsto per il vincitore di un campionato nazionale F4 eleggibile: l'assegnazione dipende dai criteri FIA. I punti F2 sono attribuiti anche ai primi tre classificati (40); il titolo F3 vale 30.</p>
+        </section>
+
+        <section class="feeder-section" aria-labelledby="talents-title">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">DALLE PROPEDEUTICHE AL MONDIALE · 2026</span>
+                    <h2 id="talents-title">Talento, tempismo, opportunità</h2>
                 </div>
-                <div class="driver-stat-box">
-                    <strong>CLASSE KzN</strong>
-                    <span>ACI Sport Sicilia Zona Sud</span>
+                <p class="feeder-section-intro">Le carriere non seguono tutte la stessa traiettoria: questi percorsi raccontano tre modi diversi di arrivare in alto.</p>
+            </div>
+            <div class="feeder-talent-grid">
+                <article class="feeder-talent-card">
+                    <span class="feeder-talent-index">01 / PERCORSO ACCELERATO</span>
+                    <h3>Andrea Kimi Antonelli</h3>
+                    <p>Dal kart ai titoli nelle formule regionali, Antonelli è passato direttamente alla F2 senza disputare la FIA F3. La promozione in Formula 1 è arrivata nel 2025: nel racconto della stagione 2026 del blog, la sua ascesa culmina nel titolo mondiale.</p>
+                    <span class="feeder-talent-tag">Kart · FRECA · F2 · F1</span>
+                </article>
+                <article class="feeder-talent-card">
+                    <span class="feeder-talent-index">02 / DAL VIVAIO AL PADDOCK</span>
+                    <h3>Oliver Bearman</h3>
+                    <p>La gavetta nelle categorie junior, i risultati in F2 e le occasioni al volante di una F1 hanno trasformato Bearman in uno dei nomi più osservati della nuova generazione. Un percorso costruito passo dopo passo, con esperienza precoce sotto i riflettori.</p>
+                    <span class="feeder-talent-tag">F4 · F3 · F2 · F1</span>
+                </article>
+                <article class="feeder-talent-card">
+                    <span class="feeder-talent-index">03 / DOPPIO TITOLO</span>
+                    <h3>Gabriel Bortoleto</h3>
+                    <p>Campione FIA F3 nel 2023 e FIA F2 nel 2024, Bortoleto ha completato una delle progressioni più nette del vivaio recente. La sua storia mostra quanto contino continuità, adattamento e risultati nelle categorie monomarca.</p>
+                    <span class="feeder-talent-tag">F3 · F2 · F1</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="feeder-karting" aria-labelledby="karting-title">
+            <div>
+                <span class="eyebrow">LA BASE DELLA PIRAMIDE</span>
+                <h2 id="karting-title">Prima delle monoposto, il kart</h2>
+            </div>
+            <p>Nel karting si imparano traiettorie, sensibilità sul limite e duelli ruota a ruota: fondamentali che accompagnano i piloti a ogni livello. In Italia ACI Sport organizza categorie per fasce d'età e specifiche tecniche, dalle classi giovanili fino ai kart a marce.</p>
+            <div class="feeder-karting-local">
+                <div>
+                    <h3>Una passione che corre anche a Messina</h3>
+                    <p>La pagina racconta il Kartodromo di Messina e le attività del Karting Club Messina come punto d'incontro per chi si avvicina al motorsport nello Stretto. Tra i piloti locali citati c'è Mario Barbaro, protagonista di gare Sprint SWS ed endurance con il team Kairos Next Generation.</p>
+                </div>
+                <div class="feeder-karting-callout">
+                    <span class="eyebrow">IL VALORE DELLA BASE</span>
+                    <p>Competere, allenarsi e imparare le procedure di gara: il primo paddock è spesso quello più vicino a casa.</p>
                 </div>
             </div>
-
-            <div class="driver-body">
-                <h4 style="margin-top: 0; color: var(--page-red); font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem;">TALENTO, VELOCITÀ PURA E COSTANZA SULLA PISTA DI CASA</h4>
-                
-                <p>Nel panorama kartistico messinese e siciliano, <strong>Mario Barbaro</strong> si è imposto all'attenzione di appassionati e addetti ai lavori come uno dei piloti più competitivi e determinati della sua generazione. Portacolori di punta negli eventi organizzati dal Karting Club Messina, Barbaro ha costruito il proprio percorso sportivo abbinando una guida aggressiva e precisa sul giro secco a una maturità strategica rara nelle gare sulla lunga distanza.</p>
-
-                <p>Nel <strong>Campionato Sprint SWS</strong> disputato al Kartodromo di Messina, Barbaro ha brillato nella categoria regina <strong>F1</strong>, firmando pole position decisive e salendo ripetutamente sul gradino più alto del podio in manche combattute sul filo dei millesimi. La sua capacità di trovare il limite del tracciato peloritano sin dalle prime curve delle qualifiche lo ha reso un punto di riferimento costante per l'intera griglia di partenza.</p>
-
-                <p>La consacrazione a livello di squadra è arrivata nelle competizioni di durata: in coppia con <em>Antonio Minutoli</em> per i colori del team <strong>Kairos Next Generation</strong>, Mario Barbaro ha conquistato una straordinaria vittoria assoluta nella <strong>2 Ore Endurance di Messina</strong>. Una gara memorabile, decisa da una gestione impeccabile dei turni di guida, dalla precisione nei sorpassi sui doppiati e da un ritmo indiavolato che ha permesso all'equipaggio di mantenere la leadership fino alla bandiera a scacchi.</p>
-
-                <p>Oltre all'esperienza nelle gare SWS, Barbaro ha esteso il proprio raggio d'azione partecipando alle competizioni federali promosse da <strong>ACI Sport Sicilia</strong> nella impegnativa categoria <strong>KzN Rookie</strong>, confrontandosi con telai a marce e motori 125cc ad altissime prestazioni sulle piste più probanti dell'isola, a testimonianza di una crescita tecnica continua e di una passione indomita per i motori.</p>
-
-                <div class="driver-quote-box">
-                    «Il karting messinese e l'attività del Karting Club Messina dimostrano come la passione genuina e l'applicazione metodica possano forgiare atleti capaci di distinguersi in gare complesse e competitive. L'esperienza di Mario Barbaro è una fonte di ispirazione per tutti gli studenti e i giovani del territorio che sognano una carriera nel motorsport.»
-                </div>
-
-                <h4 style="color: var(--page-red); font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; margin-top: 20px;">PALMARÈS E RISULTATI CHIAVE</h4>
-                
-                <div style="overflow-x: auto;">
-                    <table class="results-table">
-                        <thead>
-                            <tr>
-                                <th>Competizione</th>
-                                <th>Categoria</th>
-                                <th>Risultato / Traguardo</th>
-                                <th>Team &amp; Partner</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Campionato Sprint SWS Messina</strong></td>
-                                <td>F1 Senior</td>
-                                <td>🥇 Vittorie di tappa e pole position multiple</td>
-                                <td>Karting Club Messina</td>
-                            </tr>
-                            <tr>
-                                <td><strong>2H Endurance di Messina</strong></td>
-                                <td>Endurance a squadre</td>
-                                <td>🏆 1° Posto assoluto (Gara di durata)</td>
-                                <td>Antonio Minutoli · Kairos Next Generation</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Campionato Regionale ACI Sport Sicilia</strong></td>
-                                <td>KzN Rookie / KZ2</td>
-                                <td>🎯 Piazzamenti di vertice zonale</td>
-                                <td>ACI Sport Delegazione Sicilia</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Trofei Regionali &amp; Interprovinciali</strong></td>
-                                <td>Karting Sicilia</td>
-                                <td>📈 Presenza stabile nella top-five</td>
-                                <td>Circuiti Siciliani</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <p class="source-attribution">Fonte dati e cronache: Rielaborazione redazionale autonoma su fonti giornalistiche locali e sportive (ilcittadinodimessina.it, sportjonico.it, kartingsicilia.com e comunicati ACI Sport) ai sensi dell'Art. 65 Legge 633/1941 sul diritto di cronaca. Nessuna affiliazione commerciale o ufficiale con i soggetti citati.</p>
-            </div>
-        </div>
-    </article>
-
-    <aside>
-        <h3>REGOLE UGUALI PER TUTTI</h3>
-        <img src="rsz_malc1448.png" alt="Charles Leclerc ai tempi della Formula 2" style="width:100%; border-radius:5px;">
-        <p>Nelle categorie giovanili di Formula 2 e Formula 3, la filosofia fondamentale è l'uguaglianza tecnica:</p>
-        <ul style="font-size:13.5px; line-height:1.6; padding-left:18px;">
-            <li><strong>Monogestione telaio e motore:</strong> Tutte le scuderie impiegano lo stesso telaio Dallara e la medesima motorizzazione Mecachrome.</li>
-            <li><strong>Limitazione pneumatici:</strong> Set ridotti per costringere i piloti a una rigorosa disciplina di gestione gomma.</li>
-            <li><strong>Budget cap ridotto:</strong> Costi operativi sensibilmente inferiori rispetto alla Formula 1.</li>
-            <li><strong>Gare Sprint e griglia invertita:</strong> Format che premia abilità nei sorpassi e visione tattica.</li>
-        </ul>
-
-        <h3>🏁 KARTING: I NUMERI IN ITALIA</h3>
-        <div class="stat-box">
-            <p>🌍 <strong>135+</strong> Paesi affiliati alla CIK-FIA</p>
-            <p>🏎️ <strong>~3.500</strong> Piloti licenziati ACI Sport Karting</p>
-            <p><img src="Emojione_1F1EE-1F1F9.svg.png" alt="Bandiera italiana" width="20" height="14" style="vertical-align: middle;"> <strong>45+</strong> Kartodromi omologati in Italia</p>
-            <p>⏱️ <strong>Età minima:</strong> 6 anni (categoria Mini Rookie)</p>
-            <p>⚡ <strong>Prestazioni KZ:</strong> 0-100 km/h in circa 3.2 secondi con motori 125cc 2 tempi da 45 CV</p>
-        </div>
-
-        <h3>📍 CIRCUITO DELLO STRETTO</h3>
-        <div class="stat-box">
-            <p>🏁 <strong>Kartodromo di Messina:</strong> Polo sportivo gestito da Duilio Petrullo (Karting Club Messina)</p>
-            <p>⏱️ <strong>Format attivi:</strong> Sprint SWS F1/F2 e Trofei Endurance 2H/4H a squadre</p>
-            <p>🏆 <strong>Piloti di riferimento:</strong> Mario Barbaro, Antonio Minutoli, talenti Kairos Next Generation</p>
-        </div>
-
-        <h3>🔗 LINK UTILI FEDERALI</h3>
-        <ul style="font-size: 13px; line-height: 1.8; padding-left: 18px;">
-            <li><a href="https://www.acisport.it/it/karting/home" target="_blank" rel="noopener noreferrer">ACI Sport – Settore Karting Italia</a></li>
-            <li><a href="https://www.cikfia.com" target="_blank" rel="noopener noreferrer">CIK-FIA – Karting Internazionale</a></li>
-            <li><a href="https://www.sodiwseries.com" target="_blank" rel="noopener noreferrer">Sodi W Series (SWS) Ufficiale</a></li>
-        </ul>
-        <p class="source-attribution">I collegamenti esterni rimandano a siti web ufficiali di terze parti a scopo puramente informativo.</p>
-    </aside>
+            <p class="feeder-source-note">I dati tecnici e i regolamenti possono variare: per requisiti, punteggi e classifiche fanno fede i documenti FIA e i regolamenti ufficiali dei singoli campionati. Parco Chiuso è un fan blog indipendente e non è affiliato alla FIA o alla Formula 1.</p>
+        </section>
+    </main>
 
     <footer class="home-footer">
         <div class="footer-brand">
-            <a class="home-brand" href="index.html">
-                <img src="f1_logo.png" alt="Logo Parco Chiuso">
-                <span>PARCO CHIUSO</span>
-            </a>
+            <a class="home-brand" href="index.html"><img src="f1_logo.png" alt=""><span>PARCO CHIUSO</span></a>
             <p>Blog amatoriale indipendente sulla Formula 1 e sul motorsport. Questo sito non è affiliato, sponsorizzato o approvato da Formula One Licensing B.V., dalla FIA o da alcuna scuderia.</p>
             <p>Progetto didattico e contenuti a cura di <a href="https://www.instagram.com/alessandromafodda/" target="_blank" rel="noopener noreferrer">Alessandro Mafodda</a> (Liceo Archimede Messina). Fotografie e materiali multimediali sono attribuiti nelle rispettive sezioni.</p>
             <p><a href="Note-Legali.html">Note legali, conformità copyright, policy DMCA e crediti multimediali</a></p>
@@ -254,7 +242,7 @@
         <div class="footer-links">
             <div>
                 <span class="eyebrow">SEZIONI</span>
-                <a href="index.html#notizie">Notizie</a>
+                <a href="notizie.html">Notizie</a>
                 <a href="index.html#analisi">Analisi</a>
                 <a href="Calendario%202026.html">Calendario 2026</a>
                 <a href="Formule%20minori.html">Formule minori</a>

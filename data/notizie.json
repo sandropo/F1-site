@@ -1,51 +1,101 @@
 {
-  "data_aggiornamento": "26 Novembre 2026",
-  "hero": {
-    "kicker": "REPORT · GP DI SAN PAOLO (08 NOVEMBRE 2026)",
-    "titolo": "Capolavoro di Hamilton sotto il diluvio di Interlagos",
-    "riassunto": "Una gara epica sul bagnato consegna a Lewis Hamilton e alla Ferrari la seconda vittoria stagionale: battuto Max Verstappen dopo un duello serrato. Kimi Antonelli chiude 4°, mentre la lotta per il 2° posto mondiale si riduce a soli due punti.",
-    "tempo_lettura": "8 MIN DI LETTURA",
-    "tema": "ferrari",
-    "fonte_url": "stagione-2026.html"
-  },
-  "piu_letti": [
+  "ultimo_aggiornamento": "26 NOVEMBRE 2026",
+  "articoli": [
     {
-      "titolo": "Hamilton trionfa a Interlagos sotto il diluvio",
-      "fonte_url": "stagione-2026.html"
-    },
-    {
-      "titolo": "Antonelli è campione del mondo a 20 anni",
-      "fonte_url": "Ultime%20stagioni.html"
-    },
-    {
-      "titolo": "Come cambia la Formula 1 nel 2026",
-      "fonte_url": "La%20nuova%20F1.html"
-    }
-  ],
-  "dal_paddock": [
-    {
+      "id": "1",
       "categoria": "NOTIZIE",
-      "data": "09 NOVEMBRE 2026",
-      "titolo": "GP San Paolo: Hamilton trionfa sul bagnato, Verstappen 2°",
-      "riassunto": "La Ferrari sbanca Interlagos: Hamilton vince una gara spettacolare e si porta a soli due punti da Verstappen nella lotta per il vice-campionato.",
-      "tema": "ferrari",
-      "fonte_url": "stagione-2026.html"
+      "data": "22 NOVEMBRE 2026",
+      "titolo": "Verstappen vince a Las Vegas: Norris e Piastri sul podio",
+      "riassunto": "Il pilota Red Bull tiene alle spalle le McLaren in una gara combattuta: Norris chiude secondo, Piastri rimonta fino al terzo posto.",
+      "paragrafi": [
+        "Max Verstappen ha vinto il Gran Premio di Las Vegas davanti alle McLaren di Lando Norris e Oscar Piastri. Il pilota Red Bull ha dovuto difendere la posizione in una gara ricca di cambi al comando, con George Russell e Andrea Kimi Antonelli più volte in lotta per la vittoria.",
+        "Norris è risalito dopo essere scivolato fuori dalla top ten, mentre Piastri ha trasformato la partenza dalla quindicesima casella in un posto sul podio. Russell e Antonelli hanno chiuso appena fuori dalle prime tre posizioni: l’italiano, penalizzato in griglia per la sostituzione di componenti della power unit, ha terminato quarto.",
+        "Verstappen ha tagliato il traguardo con 0,639 secondi di margine su Norris. Il risultato lascia aperte le sfide per le posizioni di rincalzo in classifica nelle ultime gare dell’anno e consegna alla McLaren un doppio podio prezioso a Las Vegas."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
+      "tema": "redbull",
+      "fonte_nome": "Autosport",
+      "fonte_url": "https://www.autosport.com/f1/news/f1-las-vegas-gp-report/10876677/"
     },
     {
-      "categoria": "NOTIZIE",
-      "data": "07 NOVEMBRE 2026",
-      "titolo": "Sprint Race Interlagos: zampata Norris per la McLaren",
-      "riassunto": "Lando Norris vince la mini-gara del sabato resistendo agli attacchi di Verstappen e Leclerc: punti d'oro per il Mondiale Costruttori.",
-      "tema": "mclaren",
-      "fonte_url": "Calendario%202026.html"
-    },
-    {
-      "categoria": "STORIA",
-      "data": "02 NOVEMBRE 2026",
-      "titolo": "Antonelli nella storia: campione del mondo a 20 anni",
-      "riassunto": "Il talento bolognese è il più giovane iridato di sempre e riporta il titolo piloti in Italia dopo 73 anni di attesa dal trionfo di Ascari.",
+      "id": "2",
+      "categoria": "TECNICA",
+      "data": "22 NOVEMBRE 2026",
+      "titolo": "La gestione energia costa ad Antonelli la chance di vincere",
+      "riassunto": "Antonelli spiega come un rilascio anticipato dell’acceleratore abbia lasciato la Mercedes senza energia elettrica nel momento decisivo.",
+      "paragrafi": [
+        "Andrea Kimi Antonelli ha raccontato il problema che ha compromesso il suo attacco alla vittoria nel finale del GP di Las Vegas. Il pilota Mercedes ha spiegato che, nel tentativo di restare vicino a Max Verstappen e conservare l’Overtake Mode, ha sollevato il piede dall’acceleratore prima della curva 14.",
+        "Secondo la sua ricostruzione, quel rilascio ha innescato una risposta inattesa del sistema di gestione dell’energia: all’uscita della curva la batteria non era disponibile come previsto e Antonelli non è riuscito a recuperare energia nel tratto successivo. Il pilota ha stimato una perdita di quasi due secondi sul rettilineo.",
+        "Antonelli era stato il più veloce in qualifica, ma è partito più indietro per una penalità legata alla power unit. In gara è arrivato quarto. L’episodio evidenzia quanto, con le regole 2026, la gestione dell’energia e la preparazione dei sistemi possano incidere sulle opportunità di sorpasso."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
-      "fonte_url": "Ultime%20stagioni.html"
+      "fonte_nome": "Autosport",
+      "fonte_url": "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/"
+    },
+    {
+      "id": "3",
+      "categoria": "TECNICA",
+      "data": "26 NOVEMBRE 2026",
+      "titolo": "Qatar, limite di 27 giri: la strategia McLaren sotto esame",
+      "riassunto": "A Lusail ogni set avrà un tetto di percorrenza: fermarsi troppo presto può obbligare a un pit stop aggiuntivo.",
+      "paragrafi": [
+        "Per il GP del Qatar la FIA e Pirelli hanno fissato a 27 giri la percorrenza massima di ogni set di pneumatici, tre in più rispetto al limite imposto nel 2025. La misura tiene conto delle sollecitazioni del circuito di Lusail e della costruzione delle gomme 2026.",
+        "Con 57 giri in programma, il tetto condiziona direttamente la strategia: una sosta molto anticipata può lasciare troppi giri da coprire con i due set successivi e rendere necessario un ulteriore passaggio ai box. Le soste sotto Safety Car o Virtual Safety Car non cancellano i giri accumulati.",
+        "McLaren ha richiamato l’attenzione proprio sul rischio di fermarsi troppo presto. La finestra utile dipende anche dall’età dei set disponibili: i giri percorsi in altre sessioni possono concorrere al conteggio. Le squadre dovranno quindi bilanciare posizione in pista, coperture nuove e margine per completare la gara."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
+      "tema": "mclaren",
+      "fonte_nome": "Motorsport.com",
+      "fonte_url": "https://www.motorsport.com/f1/news/mclaren-flags-the-crucial-early-stop-trap-inside-qatars-raised-27-lap-tire-rule/10877828/"
+    },
+    {
+      "id": "4",
+      "categoria": "TECNICA",
+      "data": "25 NOVEMBRE 2026",
+      "titolo": "Red Bull modifica l’ala anteriore e vince a Las Vegas",
+      "riassunto": "I documenti FIA indicano un nuovo profilo sull’endplate anteriore della RB22, pensato per gestire meglio il flusso aerodinamico.",
+      "paragrafi": [
+        "I documenti tecnici depositati alla FIA per Las Vegas mostrano un aggiornamento circoscritto sulla Red Bull RB22: la squadra ha abbassato e accorciato il dive-plane, l’elemento inclinato montato sull’endplate dell’ala anteriore.",
+        "La modifica è stata classificata come intervento per aumentare il carico locale e, secondo l’analisi di Motorsport.com, mira anche a rendere più stabile il flusso diretto verso le superfici a valle. Nel 2026 questo equilibrio è importante durante il passaggio tra le configurazioni aerodinamiche per rettilinei e curve.",
+        "Verstappen ha poi conquistato la gara, ma il risultato non può essere attribuito a un singolo componente: prestazione, strategia e gestione dei duelli hanno concorso alla vittoria. L’aggiornamento offre un esempio concreto di come i team affinino la vettura anche con interventi mirati."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
+      "tema": "redbull",
+      "fonte_nome": "Motorsport.com",
+      "fonte_url": "https://www.motorsport.com/f1/news/fia-filings-reveal-the-lone-rb22-aero-update-behind-max-verstappens-las-vegas-gp-win/10877619/"
+    },
+    {
+      "id": "5",
+      "categoria": "NOTIZIE",
+      "data": "22 NOVEMBRE 2026",
+      "titolo": "Hadjar penalizzato, Perez partirà arretrato in Qatar",
+      "riassunto": "I commissari hanno sanzionato Hadjar per la gestione della Safety Car e assegnato a Perez cinque posizioni di penalità per la prossima gara.",
+      "paragrafi": [
+        "Il GP di Las Vegas ha lasciato due decisioni dei commissari destinate a pesare anche sulla vigilia del Qatar. Isack Hadjar ha ricevuto dieci secondi di penalità per aver rallentato in modo deliberato sotto Safety Car, creando spazio per il doppio pit stop della Red Bull.",
+        "La sanzione ha fatto scendere il pilota dalla quattordicesima alla quindicesima posizione. I commissari hanno giudicato la riduzione di velocità non necessaria per ragioni di sicurezza e funzionale alla strategia della squadra.",
+        "Sergio Perez ha invece ricevuto cinque posizioni di penalità in griglia per il Qatar dopo il contatto con Rafael Camara a Las Vegas, che ha provocato il ritiro della Cadillac. Le decisioni derivano da episodi distinti e seguono le valutazioni ufficiali dei commissari."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
+      "tema": "generale",
+      "fonte_nome": "Autosport",
+      "fonte_url": "https://www.autosport.com/f1/news/hadjar-penalised-after-backing-up-russell-in-las-vegas-gp-perez-given-grid-drop-for-qatar-gp/10876867/"
+    },
+    {
+      "id": "6",
+      "categoria": "STORIA",
+      "data": "18 NOVEMBRE 2026",
+      "titolo": "Antonelli, il campione dietro le quinte del box Mercedes",
+      "riassunto": "Un ritratto del campione più giovane: i test preparatori, l’intesa con il team e la passione per la pista anche nei giorni liberi.",
+      "paragrafi": [
+        "Il titolo mondiale di Kimi Antonelli corona un percorso costruito dentro e intorno al paddock. Autosport ripercorre la crescita del bolognese attraverso le persone che ne hanno seguito l’ingresso nel programma Mercedes e i test organizzati nel 2024 per prepararlo all’esordio in Formula 1.",
+        "Il piano iniziale del team, raccontato nell’articolo, prevedeva un 2025 di apprendistato e un contributo significativo nella stagione successiva. Antonelli ha bruciato le tappe: a vent’anni è diventato il più giovane campione del mondo, mantenendo un rapporto diretto con tecnici e meccanici.",
+        "Anche nei momenti liberi, il richiamo del circuito resta forte: il profilo racconta che il pilota ha scelto di tornare in pista persino durante un weekend senza gare. Al di là del trofeo, il ritratto mette in luce il lavoro collettivo e le abitudini che accompagnano la sua ascesa."
+      ],
+      "tempo_lettura": "3 MIN DI LETTURA",
+      "tema": "mercedes",
+      "fonte_nome": "Autosport",
+      "fonte_url": "https://www.autosport.com/f1/news/the-antonelli-you-dont-know-daily-life-with-f1s-newest-champion/10875217/"
     }
   ]
 }

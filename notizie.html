@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le ultime notizie dal paddock di Formula 1: cronaca, tecnica e storie selezionate dalla redazione di Parco Chiuso.">
+    <title>Dal Paddock | Notizie F1 | Parco Chiuso</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="theme-color" content="#CC0000">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="media/pwa-icon-192.png">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com https://runtime-api.voiceflow.com wss://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com https: data:">
+    <link rel="stylesheet" href="F1.css">
+    <script src="theme.js"></script>
+    <script src="notizie.js" defer></script>
+</head>
+<body class="home-page">
+    <header class="home-header">
+        <a class="home-brand" href="index.html" aria-label="Parco Chiuso, homepage">
+            <img src="f1_logo.png" alt="Logo F1">
+            <span>PARCO CHIUSO</span>
+        </a>
+        <span class="fan-badge">FAN BLOG NON UFFICIALE</span>
+    </header>
+
+    <menu class="home-menu">
+        <button class="menu-toggle" type="button" aria-label="Menu di navigazione" aria-controls="primary-navigation" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+        <ul id="primary-navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notizie.html" aria-current="page">Notizie</a></li>
+            <li><a href="La%20nuova%20F1.html">La nuova F1</a></li>
+            <li><a href="Calendario%202026.html">Calendario 2026</a></li>
+            <li><a href="Albo%20d'oro.html">Albo d'oro</a></li>
+            <li><a href="Ultime%20stagioni.html">Ultime stagioni</a></li>
+            <li><a href="10-finali-f1.html">10 finali F1</a></li>
+            <li><a href="Quando%20nasce.html">Quando nasce</a></li>
+            <li><a href="Formule%20minori.html">Formule minori</a></li>
+        </ul>
+    </menu>
+
+    <main class="home-content paddock-index">
+        <section class="paddock-intro" aria-labelledby="paddock-title">
+            <span class="eyebrow">CRONACA · TECNICA · STORIE</span>
+            <h1 id="paddock-title">DAL PADDOCK</h1>
+            <p>Sei storie, selezionate e aggiornate dalla redazione: i fatti e i dettagli che raccontano il Mondiale.</p>
+            <p id="news-update" class="news-update" aria-live="polite">Aggiornamento in corso…</p>
+        </section>
+
+        <nav class="news-filters" aria-label="Filtra le notizie per categoria">
+            <button type="button" class="news-filter is-active" data-news-filter="TUTTE" aria-pressed="true">TUTTE</button>
+            <button type="button" class="news-filter" data-news-filter="NOTIZIE" aria-pressed="false">NOTIZIE</button>
+            <button type="button" class="news-filter" data-news-filter="TECNICA" aria-pressed="false">TECNICA</button>
+            <button type="button" class="news-filter" data-news-filter="STORIA" aria-pressed="false">STORIA</button>
+        </nav>
+
+        <div id="news-grid" class="story-grid news-grid" aria-live="polite">
+            <p class="news-grid-status" role="status">Caricamento delle notizie…</p>
+        </div>
+    </main>
+
+    <footer class="home-footer">
+        <div class="footer-brand">
+            <a class="home-brand" href="index.html"><img src="f1_logo.png" alt=""><span>PARCO CHIUSO</span></a>
+            <p>Blog amatoriale sulla Formula 1. Questo sito non è affiliato, sponsorizzato o approvato da Formula 1, dalla FIA o da alcuna scuderia.</p>
+            <p>Progetto e contenuti di <a href="https://www.instagram.com/alessandromafodda/" target="_blank" rel="noopener noreferrer">Alessandro Mafodda</a>. Foto e altri contenuti sono attribuiti nelle rispettive pagine.</p>
+            <p><a href="Note-Legali.html">Note legali, policy DMCA e crediti multimediali</a></p>
+        </div>
+        <div class="footer-links">
+            <div><span class="eyebrow">SEZIONI</span><a href="notizie.html">Notizie</a><a href="index.html#analisi">Dal Paddock</a><a href="Calendario%202026.html">Calendario</a></div>
+            <div><span class="eyebrow">REDAZIONE</span><a href="index.html#community">Chi siamo</a><a href="https://www.instagram.com/alessandromafodda/" target="_blank" rel="noopener noreferrer">Contatti</a></div>
+        </div>
+    </footer>
+</body>
+</html>

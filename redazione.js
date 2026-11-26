@@ -2,168 +2,108 @@
   "use strict";
 
   var NEWS_URL = "./data/notizie.json";
-
   var THEME_IMAGES = {
     ferrari: {
       src: "Hamilton-Verstappen-e1632491072762.png",
-      alt: "Monoposto Ferrari in pista"
+      alt: "Duello in pista tra Lewis Hamilton e Max Verstappen"
     },
     mercedes: {
       src: "kimi-antonelli-campione-2026.png",
-      alt: "Andrea Kimi Antonelli con la Mercedes"
+      alt: "Andrea Kimi Antonelli festeggia il titolo 2026"
     },
     redbull: {
       src: "Max-Verstappen-campione-mondo-f1-1.png",
-      alt: "Monoposto Red Bull Racing in pista"
+      alt: "Max Verstappen con la Red Bull"
     },
     mclaren: {
       src: "formula-1-2023-qatar-sprint_10.png",
-      alt: "Monoposto McLaren in gara"
+      alt: "Monoposto in azione durante il Gran Premio del Qatar"
     },
     generale: {
       src: "f1_fia_monoposto_2026_regole.png",
-      alt: "Formula 1 stagione 2026"
+      alt: "Monoposto di Formula 1 secondo il regolamento 2026"
     }
   };
 
-  function getThemeAsset(tema) {
-    var key = String(tema || "").trim().toLowerCase();
-    return THEME_IMAGES[key] || THEME_IMAGES.generale;
+  function getThemeAsset(theme) {
+    return THEME_IMAGES[String(theme || "").toLowerCase()] || THEME_IMAGES.generale;
   }
 
-  function sanitizeUrl(url) {
-    var value = String(url || "").trim();
-    if (/^https?:\/\//i.test(value)) {
-      return { href: value, external: true };
+  function createArticleCard(item) {
+    if (!/^[1-6]$/.test(String(item.id || ""))) {
+      throw new Error("ID articolo non valido.");
     }
-    if (/^[a-z0-9._%\-/]+(?:#[a-z0-9_-]+)?$/i.test(value)) {
-      return { href: value, external: false };
-    }
-    return { href: "#analisi", external: false };
+
+    var articleUrl = "articolo.html?id=" + encodeURIComponent(item.id);
+    var asset = getThemeAsset(item.tema);
+    var card = document.createElement("article");
+    card.className = "story-card";
+
+    var photoLink = document.createElement("a");
+    photoLink.className = "story-photo";
+    photoLink.href = articleUrl;
+
+    var image = document.createElement("img");
+    image.src = asset.src;
+    image.alt = "Immagine di repertorio: " + asset.alt;
+    image.loading = "lazy";
+    image.decoding = "async";
+    photoLink.appendChild(image);
+
+    var copy = document.createElement("div");
+    copy.className = "story-card-copy";
+
+    var metadata = document.createElement("span");
+    metadata.className = "eyebrow";
+    metadata.textContent = String(item.categoria || "NOTIZIE") + " · " + String(item.data || "");
+
+    var heading = document.createElement("h3");
+    var titleLink = document.createElement("a");
+    titleLink.href = articleUrl;
+    titleLink.textContent = String(item.titolo || "Notizia dal paddock");
+    heading.appendChild(titleLink);
+
+    var summary = document.createElement("p");
+    summary.textContent = String(item.riassunto || "");
+
+    copy.append(metadata, heading, summary);
+    card.append(photoLink, copy);
+    return card;
   }
 
-  function applyLinkTarget(anchor, safeLink) {
-    anchor.setAttribute("href", safeLink.href);
-    if (safeLink.external) {
-      anchor.setAttribute("target", "_blank");
-      anchor.setAttribute("rel", "noopener noreferrer");
-    }
-  }
-
-  function renderHero(hero) {
-    if (!hero || typeof hero !== "object") return;
-
-    var img = document.getElementById("hero-img");
-    var kicker = document.getElementById("hero-kicker");
-    var title = document.getElementById("hero-title");
-    var summary = document.getElementById("hero-summary");
-    var meta = document.getElementById("hero-meta");
-
-    var asset = getThemeAsset(hero.tema);
-    if (img) {
-      img.src = asset.src;
-      img.alt = hero.titolo ? String(hero.titolo) : asset.alt;
-    }
-    if (kicker && hero.kicker) {
-      kicker.textContent = String(hero.kicker);
-    }
-    if (title && hero.titolo) {
-      title.textContent = String(hero.titolo);
-    }
-    if (summary && hero.riassunto) {
-      summary.textContent = String(hero.riassunto);
-    }
-    if (meta && hero.tempo_lettura) {
-      var dot = document.createElement("span");
-      dot.textContent = "·";
-      meta.replaceChildren(
-        document.createTextNode("DI REDAZIONE "),
-        dot,
-        document.createTextNode(" " + String(hero.tempo_lettura))
-      );
-    }
-  }
-
-  function renderMostRead(items) {
-    var list = document.getElementById("most-read-list");
-    if (!list || !Array.isArray(items) || items.length === 0) return;
-
-    var fragment = document.createDocumentFragment();
-    items.slice(0, 3).forEach(function (item, idx) {
-      var li = document.createElement("li");
-      var num = document.createElement("span");
-      num.textContent = String(idx + 1).padStart(2, "0");
-
-      var link = document.createElement("a");
-      link.textContent = String(item.titolo || "");
-      applyLinkTarget(link, sanitizeUrl(item.fonte_url));
-
-      li.append(num, link);
-      fragment.appendChild(li);
-    });
-
-    list.replaceChildren(fragment);
-  }
-
-  function renderPaddockGrid(cards) {
-    var grid = document.getElementById("paddock-news-grid");
-    if (!grid || !Array.isArray(cards) || cards.length === 0) return;
-
-    var fragment = document.createDocumentFragment();
-    cards.slice(0, 3).forEach(function (item) {
-      var article = document.createElement("article");
-      article.className = "story-card";
-
-      var safeLink = sanitizeUrl(item.fonte_url);
-      var asset = getThemeAsset(item.tema);
-
-      var photoLink = document.createElement("a");
-      photoLink.className = "story-photo";
-      applyLinkTarget(photoLink, safeLink);
-
-      var img = document.createElement("img");
-      img.src = asset.src;
-      img.alt = item.titolo ? String(item.titolo) : asset.alt;
-      photoLink.appendChild(img);
-
-      var copy = document.createElement("div");
-      copy.className = "story-card-copy";
-
-      var eyebrow = document.createElement("span");
-      eyebrow.className = "eyebrow";
-      var cat = String(item.categoria || "NOTIZIE").toUpperCase();
-      var date = item.data ? " · " + String(item.data).toUpperCase() : "";
-      eyebrow.textContent = cat + date;
-
-      var h3 = document.createElement("h3");
-      var titleLink = document.createElement("a");
-      titleLink.textContent = String(item.titolo || "");
-      applyLinkTarget(titleLink, safeLink);
-      h3.appendChild(titleLink);
-
-      var p = document.createElement("p");
-      p.textContent = String(item.riassunto || "");
-
-      copy.append(eyebrow, h3, p);
-      article.append(photoLink, copy);
-      fragment.appendChild(article);
-    });
-
-    grid.replaceChildren(fragment);
+  function showStatus(grid, message, isError) {
+    var status = document.createElement("p");
+    status.className = "news-grid-status";
+    status.setAttribute("role", isError ? "alert" : "status");
+    status.textContent = message;
+    grid.replaceChildren(status);
   }
 
   async function initRedazione() {
+    var grid = document.getElementById("paddock-news-grid");
+    if (!grid) {
+      return;
+    }
+
     try {
-      var response = await fetch(NEWS_URL, { cache: "no-cache" });
+      var response = await fetch(NEWS_URL, { cache: "no-store" });
       if (!response.ok) {
         throw new Error("HTTP " + response.status);
       }
-      var data = await response.json();
-      renderHero(data.hero);
-      renderMostRead(data.piu_letti);
-      renderPaddockGrid(data.dal_paddock);
+
+      var payload = await response.json();
+      if (!payload || !Array.isArray(payload.articoli) || payload.articoli.length === 0) {
+        throw new Error("Il file notizie non contiene articoli.");
+      }
+
+      var fragment = document.createDocumentFragment();
+      payload.articoli.slice(0, 3).forEach(function (item) {
+        fragment.appendChild(createArticleCard(item));
+      });
+      grid.replaceChildren(fragment);
     } catch (error) {
-      console.warn("Impossibile caricare " + NEWS_URL + ", mantenute le notizie statiche in pagina:", error);
+      console.error("Impossibile caricare le notizie dal paddock:", error);
+      showStatus(grid, "Le notizie non sono al momento disponibili. Riprova tra poco.", true);
     }
   }
 

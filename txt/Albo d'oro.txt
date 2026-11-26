@@ -1246,8 +1246,7 @@
                 Fernando Alonso, un talento puro, capace di imprese straordinarie e di far sognare i tifosi.
                 Questi sono solo alcuni dei nomi che hanno fatto grande la Ferrari. Ogni pilota che ha indossato il rosso ha contribuito a scrivere pagine indimenticabili della storia di questa scuderia. Abbiamo già visto come la Ferrari sia una delle scuderie più vincenti della Formula 1. Oltre ai titoli mondiali, la Rossa ha collezionato una serie incredibile di record che l'hanno resa unica nel suo genere. Ad esempio, la Ferrari detiene il record per il maggior numero di vittorie in gara, ha conquistato più pole position di qualsiasi altra scuderia. Questi numeri testimoniano la superiorità della Ferrari e la sua capacità di dominare la Formula 1 per lunghi periodi, ma i numeri non bastano a raccontare la storia della Ferrari. Sono le sue monoposto, vere e proprie opere d'arte, a far battere il cuore degli appassionati. Modelli come la Ferrari F2004, guidata da Michael Schumacher, e la Ferrari 312 T2 di Niki Lauda sono entrate nella leggenda per la loro bellezza e per le vittorie conquistate. Queste macchine sono molto più di semplici strumenti per vincere le gare: sono dei veri e propri simboli, in grado di emozionare generazioni di tifosi.</p>
                 <video width="100%"  controls>
-                  <source src="F2004 la F1 talmente veloce da mettere PAURA alla Ferrari stessa.mp4" type="video/mp4">
-                  <source src="F2004 la F1 talmente veloce da mettere PAURA alla Ferrari stessa.mp4" type="video/ogg">
+                  <source src="media/video-f2004.mp4" type="video/mp4">
                   Il browser non supporta questo video.
                 </video>
       

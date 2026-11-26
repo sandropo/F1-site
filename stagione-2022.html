@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+    <meta charset="UTF-8">
     <title>Formula 1 - Campionato Mondiale 2022</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta name="theme-color" content="#CC0000">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="media/pwa-icon-192.png">
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com https://runtime-api.voiceflow.com wss://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com https: data:">
     <link rel="stylesheet" type="text/css" href="F1.css">
     <script src="theme.js"></script>
 </head>
@@ -70,18 +70,22 @@
                 <h3>Video d'Archivio:</h3>
         <video controls style="width: 100%; max-height: 440px;">
             <source src="media/video-ground-effect.mp4" type="video/mp4">
-            <source src="media/video-ground-effect.mp4" type="video/webm">
             Il tuo browser non supporta la riproduzione video.
-        </video>        <h3>Highlights Embeddati dal Canale Ufficiale YouTube di Formula 1®:</h3>
-        <div class="video-container">
-            <iframe src="https://www.youtube-nocookie.com/embed/11p1Z1bL54M" title="F1 Highlights 2022" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
+        </video>        <h3>Archivio visivo della stagione</h3>
+        <figure class="editorial-media-card">
+            <img src="media/season-2022.jpg" alt="Fotografia d'archivio della Formula 1 nella stagione 2022" loading="lazy" decoding="async">
+            <figcaption>
+                <span class="editorial-media-badge">ARCHIVIO F1</span>
+                <strong>La stagione 2022</strong>
+                <span>Monoposto, assetto e sviluppo aerodinamico: una fotografia d'archivio per ripercorrere le soluzioni tecniche dell'annata.</span>
+            </figcaption>
+        </figure>
 
   </article>
 
   <aside>
         <h3>Classifica Piloti 2022</h3>
-        <table style="width:100%">
+        <div class="season-table-scroll"><table style="width:100%">
             <tr>
                 <th>Pos</th>
                 <th>Pilota</th>
@@ -114,10 +118,10 @@
                 <td>Ferrari</td>
                 <td>246</td>
             </tr>
-        </table>
+        </table></div>
 
         <h3>Classifica Costruttori 2022</h3>
-        <table style="width:100%">
+        <div class="season-table-scroll"><table style="width:100%">
             <tr>
                 <th>Pos</th>
                 <th>Scuderia</th>
@@ -144,7 +148,7 @@
                 <td>McLaren</td>
                 <td>159</td>
             </tr>
-        </table>
+        </table></div>
 
         <div style="margin-top: 25px; text-align: center;">
             <a href="Ultime%20stagioni.html" class="season-card-btn" style="width: 100%;">← Tutte le Stagioni</a>
@@ -159,7 +163,7 @@
         <p><a href="Note-Legali.html">Note legali, policy DMCA e crediti multimediali</a></p>
     </div>
     <div class="footer-links">
-        <div><span class="eyebrow">SEZIONI</span><a href="index.html#notizie">Notizie</a><a href="index.html#analisi">Analisi</a><a href="Calendario%202026.html">Calendario</a></div>
+        <div><span class="eyebrow">SEZIONI</span><a href="notizie.html">Notizie</a><a href="index.html#analisi">Analisi</a><a href="Calendario%202026.html">Calendario</a></div>
         <div><span class="eyebrow">REDAZIONE</span><a href="index.html#community">Chi siamo</a><a href="https://www.instagram.com/alessandromafodda/" target="_blank" rel="noopener noreferrer">Contatti</a></div>
     </div>
 </footer>
