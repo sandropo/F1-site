@@ -1,0 +1,285 @@
+{
+  "ultimo_aggiornamento": "2026-11-26",
+  "calendario": [
+    {
+      "id": "aus-2026",
+      "data_label": "08 MAR",
+      "data_iso": "2026-03-08T04:00:00Z",
+      "nome": "Gran Premio d'Australia",
+      "circuito": "Albert Park Circuit",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "chn-2026",
+      "data_label": "15 MAR",
+      "data_iso": "2026-03-15T07:00:00Z",
+      "nome": "Gran Premio di Cina",
+      "circuito": "Shanghai International Circuit",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": true
+    },
+    {
+      "id": "jpn-2026",
+      "data_label": "29 MAR",
+      "data_iso": "2026-03-29T05:00:00Z",
+      "nome": "Gran Premio del Giappone",
+      "circuito": "Suzuka Circuit",
+      "vincitore": "M. Verstappen (Red Bull)",
+      "sprint": false
+    },
+    {
+      "id": "mia-2026",
+      "data_label": "03 MAG",
+      "data_iso": "2026-05-03T20:00:00Z",
+      "nome": "Gran Premio di Miami",
+      "circuito": "Miami International Autodrome",
+      "vincitore": "L. Norris (McLaren)",
+      "sprint": true
+    },
+    {
+      "id": "can-2026",
+      "data_label": "24 MAG",
+      "data_iso": "2026-05-24T18:00:00Z",
+      "nome": "Gran Premio del Canada",
+      "circuito": "Circuit Gilles-Villeneuve",
+      "vincitore": "G. Russell (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "mon-2026",
+      "data_label": "07 GIU",
+      "data_iso": "2026-06-07T13:00:00Z",
+      "nome": "Gran Premio di Monaco",
+      "circuito": "Circuit de Monaco",
+      "vincitore": "C. Leclerc (Ferrari)",
+      "sprint": false
+    },
+    {
+      "id": "esp-2026",
+      "data_label": "14 GIU",
+      "data_iso": "2026-06-14T13:00:00Z",
+      "nome": "Gran Premio di Barcellona-Catalogna",
+      "circuito": "Circuit de Barcelona-Catalunya",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "aut-2026",
+      "data_label": "28 GIU",
+      "data_iso": "2026-06-28T13:00:00Z",
+      "nome": "Gran Premio d'Austria",
+      "circuito": "Red Bull Ring",
+      "vincitore": "M. Verstappen (Red Bull)",
+      "sprint": true
+    },
+    {
+      "id": "gbr-2026",
+      "data_label": "05 LUG",
+      "data_iso": "2026-07-05T14:00:00Z",
+      "nome": "Gran Premio di Gran Bretagna",
+      "circuito": "Silverstone Circuit",
+      "vincitore": "L. Hamilton (Ferrari)",
+      "sprint": true
+    },
+    {
+      "id": "bel-2026",
+      "data_label": "19 LUG",
+      "data_iso": "2026-07-19T13:00:00Z",
+      "nome": "Gran Premio del Belgio",
+      "circuito": "Circuit de Spa-Francorchamps",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "hun-2026",
+      "data_label": "26 LUG",
+      "data_iso": "2026-07-26T13:00:00Z",
+      "nome": "Gran Premio d'Ungheria",
+      "circuito": "Hungaroring",
+      "vincitore": "L. Norris (McLaren)",
+      "sprint": false
+    },
+    {
+      "id": "ned-2026",
+      "data_label": "23 AGO",
+      "data_iso": "2026-08-23T13:00:00Z",
+      "nome": "Gran Premio dei Paesi Bassi",
+      "circuito": "Circuit Zandvoort",
+      "vincitore": "M. Verstappen (Red Bull)",
+      "sprint": true
+    },
+    {
+      "id": "ita-2026",
+      "data_label": "06 SET",
+      "data_iso": "2026-09-06T13:00:00Z",
+      "nome": "Gran Premio d'Italia",
+      "circuito": "Autodromo Nazionale Monza",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "mad-2026",
+      "data_label": "13 SET",
+      "data_iso": "2026-09-13T13:00:00Z",
+      "nome": "Gran Premio di Madrid",
+      "circuito": "Circuito IFEMA Madrid",
+      "vincitore": "C. Leclerc (Ferrari)",
+      "sprint": false
+    },
+    {
+      "id": "aze-2026",
+      "data_label": "26 SET",
+      "data_iso": "2026-09-26T11:00:00Z",
+      "nome": "Gran Premio dell'Azerbaijan",
+      "circuito": "Baku City Circuit",
+      "vincitore": "G. Russell (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "bhr-2026",
+      "data_label": "04 OTT",
+      "data_iso": "2026-10-04T15:00:00Z",
+      "nome": "Gran Premio del Bahrain",
+      "circuito": "Bahrain International Circuit",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "sgp-2026",
+      "data_label": "11 OTT",
+      "data_iso": "2026-10-11T12:00:00Z",
+      "nome": "Gran Premio di Singapore",
+      "circuito": "Marina Bay Street Circuit",
+      "vincitore": "L. Norris (McLaren)",
+      "sprint": true
+    },
+    {
+      "id": "usa-2026",
+      "data_label": "25 OTT",
+      "data_iso": "2026-10-25T19:00:00Z",
+      "nome": "Gran Premio degli Stati Uniti",
+      "circuito": "Circuit of the Americas",
+      "vincitore": "M. Verstappen (Red Bull)",
+      "sprint": false
+    },
+    {
+      "id": "mex-2026",
+      "data_label": "01 NOV",
+      "data_iso": "2026-11-01T20:00:00Z",
+      "nome": "Gran Premio del Messico",
+      "circuito": "Autódromo Hermanos Rodríguez",
+      "vincitore": "A. K. Antonelli (Mercedes)",
+      "sprint": false
+    },
+    {
+      "id": "sap-2026",
+      "data_label": "08 NOV",
+      "data_iso": "2026-11-08T17:00:00Z",
+      "nome": "Gran Premio di San Paolo",
+      "circuito": "Autódromo José Carlos Pace",
+      "vincitore": "L. Hamilton (Ferrari)",
+      "sprint": true
+    },
+    {
+      "id": "lvg-2026",
+      "data_label": "22 NOV",
+      "data_iso": "2026-11-22T03:00:00Z",
+      "nome": "Gran Premio di Las Vegas",
+      "circuito": "Las Vegas Strip Circuit",
+      "vincitore": "L. Norris (McLaren)",
+      "sprint": false
+    },
+    {
+      "id": "qat-2026",
+      "data_label": "29 NOV",
+      "data_iso": "2026-11-29T17:00:00Z",
+      "nome": "Gran Premio del Qatar",
+      "circuito": "Lusail International Circuit",
+      "vincitore": "",
+      "sprint": true
+    },
+    {
+      "id": "abu-2026",
+      "data_label": "06 DIC",
+      "data_iso": "2026-12-06T13:00:00Z",
+      "nome": "Gran Premio di Abu Dhabi",
+      "circuito": "Yas Marina Circuit",
+      "vincitore": "",
+      "sprint": false
+    }
+  ],
+  "classifica_piloti": [
+    {
+      "pos": 1,
+      "pilota": "A. K. Antonelli (Campione)",
+      "team": "Mercedes",
+      "colore": "#27F4D2",
+      "punti": 392,
+      "vittorie": 7,
+      "podi": 15,
+      "pole": 8
+    },
+    {
+      "pos": 2,
+      "pilota": "M. Verstappen",
+      "team": "Red Bull",
+      "colore": "#3671C6",
+      "punti": 279,
+      "vittorie": 4,
+      "podi": 11,
+      "pole": 5
+    },
+    {
+      "pos": 3,
+      "pilota": "L. Hamilton",
+      "team": "Ferrari",
+      "colore": "#E80020",
+      "punti": 277,
+      "vittorie": 2,
+      "podi": 10,
+      "pole": 3
+    },
+    {
+      "pos": 4,
+      "pilota": "G. Russell",
+      "team": "Mercedes",
+      "colore": "#27F4D2",
+      "punti": 265,
+      "vittorie": 2,
+      "podi": 9,
+      "pole": 2
+    },
+    {
+      "pos": 5,
+      "pilota": "C. Leclerc",
+      "team": "Ferrari",
+      "colore": "#E80020",
+      "punti": 255,
+      "vittorie": 2,
+      "podi": 8,
+      "pole": 3
+    },
+    {
+      "pos": 6,
+      "pilota": "L. Norris",
+      "team": "McLaren",
+      "colore": "#FF8000",
+      "punti": 236,
+      "vittorie": 4,
+      "podi": 8,
+      "pole": 2
+    }
+  ],
+  "ultimo_risultato_ufficiale": {
+    "gp_id": "sap-2026",
+    "gp_nome": "Gran Premio di San Paolo",
+    "podio": [
+      "Lewis Hamilton (Ferrari)",
+      "Max Verstappen (Red Bull)",
+      "George Russell (Mercedes)"
+    ],
+    "pole": "Lando Norris (McLaren)",
+    "giro_veloce": "Andrea Kimi Antonelli (Mercedes)"
+  }
+}

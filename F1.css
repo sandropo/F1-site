@@ -4080,3 +4080,337 @@ html[data-theme="light"] body:not(.home-page) > footer.home-footer {
     animation: none;
   }
 }
+
+
+/* =========================================================
+   Automated Calendar States, Tire Strategy, Starting Lights & Glossary
+   ========================================================= */
+
+.home-page .calendar-list li.is-next {
+  border-left: 3px solid var(--home-red);
+  padding-left: 10px;
+}
+
+.home-page .calendar-list li.is-live {
+  border-left: 3px solid #2e7d32;
+  padding-left: 10px;
+}
+
+.home-page .calendar-list li.is-completed {
+  opacity: 0.78;
+}
+
+/* Tire Strategy Comparison */
+.strategy-block {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--home-border);
+}
+
+.strategy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.strategy-header h3 {
+  margin: 0;
+  font: italic 700 16px/1 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  text-transform: uppercase;
+  color: var(--home-text);
+}
+
+.strategy-legend {
+  display: flex;
+  gap: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--home-muted);
+}
+
+.strategy-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.strategy-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.strategy-dot.is-soft { background: #e10600; }
+.strategy-dot.is-medium { background: #ffd500; }
+.strategy-dot.is-hard { background: #f3f4f6; }
+
+.strategy-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.strategy-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+.strategy-driver {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--home-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.strategy-bars {
+  display: flex;
+  gap: 3px;
+  height: 20px;
+  background: var(--home-surface-raised, rgba(128, 128, 128, 0.12));
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.strategy-stint {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: help;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.strategy-stint:hover,
+.strategy-stint:focus-visible {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  z-index: 3;
+  outline: none;
+}
+
+.strategy-stint.stint-soft {
+  background: #e10600;
+  color: #ffffff;
+}
+
+.strategy-stint.stint-medium {
+  background: #ffd500;
+  color: #111317;
+}
+
+.strategy-stint.stint-hard {
+  background: #f3f4f6;
+  color: #111317;
+  border: 1px solid #cbd5e1;
+}
+
+.strategy-stint::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 7px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 220px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: #111317;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: normal;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 20;
+}
+
+.strategy-stint:hover::after,
+.strategy-stint:focus-visible::after {
+  opacity: 1;
+}
+
+/* F1 Starting Lights Mini-Game */
+.lights-panel {
+  border: 1px solid var(--home-border);
+  border-radius: 8px;
+  background: var(--home-surface);
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+
+.lights-stage {
+  background: #111317;
+  border: 1px solid #262a33;
+  border-radius: 8px;
+  padding: 20px 16px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lights-stage.is-armed {
+  border-color: #cc0000;
+}
+
+.lights-stage.is-go {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.35);
+}
+
+.lights-stage.is-jump {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35);
+}
+
+.lights-gantry {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.light-pod {
+  width: 44px;
+  padding: 8px 6px;
+  border-radius: 6px;
+  background: #1c2028;
+  border: 1px solid #303644;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+}
+
+.light-lamp {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #2b1315;
+  border: 1px solid #471c1f;
+  transition: background 0.08s ease, box-shadow 0.08s ease;
+}
+
+.light-pod.is-on .light-lamp:nth-child(n+2) {
+  background: #ff1e1e;
+  border-color: #ff6b6b;
+  box-shadow: 0 0 14px rgba(255, 30, 30, 0.85);
+}
+
+.lights-readout {
+  font: italic 700 28px/1.1 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+
+.lights-readout.is-fast {
+  color: #4ade80;
+}
+
+.lights-readout.is-jump {
+  color: #fbbf24;
+}
+
+.lights-comparison {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #b8bec9;
+}
+
+.lights-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lights-start-btn {
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 18px;
+  background: #cc0000;
+  color: #ffffff;
+  font: 700 12px/1 Inter, Arial, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.lights-start-btn:hover:not(:disabled) {
+  background: #e10600;
+}
+
+.lights-start-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.lights-best {
+  font-size: 12px;
+  color: var(--home-muted);
+}
+
+.lights-best strong {
+  color: var(--home-text);
+}
+
+/* Interactive Technical Glossary ("Dizionario del Paddock") */
+.glossary-term {
+  border-bottom: 1.5px dashed #cc0000;
+  cursor: help;
+  font-weight: 600;
+  color: inherit;
+  padding: 0 1px;
+  transition: background-color 0.15s ease;
+}
+
+.glossary-term:hover,
+.glossary-term:focus-visible {
+  background-color: rgba(204, 0, 0, 0.1);
+  outline: none;
+}
+
+.glossary-popover {
+  position: absolute;
+  z-index: 9999;
+  width: min(290px, calc(100vw - 24px));
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #14171d;
+  color: #f3f4f6;
+  border: 1px solid #cc0000;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  font: 400 12px/1.45 Inter, Arial, sans-serif;
+  text-align: left;
+  pointer-events: none;
+}
+
+.glossary-popover[hidden] {
+  display: none;
+}
+
+.glossary-popover strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #ff4d4d;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

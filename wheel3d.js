@@ -137,13 +137,39 @@ if (viewer) {
     }, 20000);
   }
 
-  if (customElements.get("model-viewer")) {
-    startFallbackTimer();
-  } else if (window.customElements && window.customElements.whenDefined) {
-    customElements.whenDefined("model-viewer").then(() => {
+  let modelRequested = false;
+
+  function loadModel() {
+    if (modelRequested) return;
+    modelRequested = true;
+
+    if (!viewer.getAttribute("src") && viewer.dataset.src) {
+      viewer.setAttribute("src", viewer.dataset.src);
+    }
+
+    if (customElements.get("model-viewer")) {
       startFallbackTimer();
-    }).catch(showFallback);
+    } else if (window.customElements && window.customElements.whenDefined) {
+      customElements.whenDefined("model-viewer").then(() => {
+        startFallbackTimer();
+      }).catch(showFallback);
+    } else {
+      startFallbackTimer();
+    }
+  }
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          loadModel();
+        }
+      },
+      { rootMargin: "250px 0px" }
+    );
+    observer.observe(viewer);
   } else {
-    startFallbackTimer();
+    loadModel();
   }
 }

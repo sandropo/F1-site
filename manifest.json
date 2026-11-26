@@ -1,0 +1,26 @@
+{
+  "name": "Parco Chiuso — Formula 1",
+  "short_name": "Parco Chiuso",
+  "description": "Blog amatoriale sulla Formula 1: notizie, analisi tecniche, calendario 2026 e archivio stagioni.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#111317",
+  "theme_color": "#CC0000",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "media/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "media/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

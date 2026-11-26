@@ -5,10 +5,14 @@
     <head>
         <title>Calendario 2026</title>
         <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="theme-color" content="#CC0000">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="media/pwa-icon-192.png">
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-Content-Type-Options" content="nosniff">
         <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com;">
         <link rel="stylesheet" type="text/css" href="F1.css">
         <script type="importmap">
         {
@@ -343,7 +347,7 @@
                     <td><img src="Messico.png" alt="Mappa del circuito del GP di Messico" style width="200"></td>
                   </tr>
 
-                  <tr style="background-color: #f0f8f0;">
+                  <tr data-race-round="20" data-race-start="2026-11-06T15:30:00Z" data-race-end="2026-11-08T23:59:59Z" style="background-color: #f0f8f0;">
                     <td>20</td>
                     <td>6-8 novembre</td>
                     <td>San Paolo* (Vinto da L. Hamilton · Ferrari)</td>
@@ -356,8 +360,8 @@
                     <td><img src="Brasile_interlagos_map_mappa.png" alt="Mappa del circuito del GP di San Paolo" style width="200"></td>
                   </tr>
 
-                  <tr style="background-color: #fff8e1; border: 2px solid #CC0000;">
-                    <td>21 (Prossimo)</td>
+                  <tr data-race-round="21" data-race-start="2026-11-21T00:30:00Z" data-race-end="2026-11-22T23:59:59Z" style="background-color: #f0f8f0;">
+                    <td>21</td>
                     <td>20-22 novembre</td>
                     <td>Las Vegas</td>
                     <td>01:30*</td>
@@ -369,8 +373,8 @@
                     <td><img src="las-vegas.png" alt="Mappa del circuito del GP di Las Vegas" style width="200"></td>
                   </tr>
 
-                  <tr style="background-color: #fff8e1;">
-                    <td>22</td>
+                  <tr data-race-round="22" data-race-start="2026-11-27T13:30:00Z" data-race-end="2026-11-29T23:59:59Z" style="background-color: #fff8e1; border: 2px solid #CC0000;">
+                    <td>22 (Prossimo)</td>
                     <td>27-29 novembre</td>
                     <td>Qatar*</td>
                     <td>14:30</td>
@@ -382,7 +386,7 @@
                     <td><img src="Quatar.png" alt="Mappa del circuito del GP di Qatar" style width="200"></td>
                   </tr>
 
-                  <tr style="background-color: #fff8e1;">
+                  <tr data-race-round="23" data-race-start="2026-12-04T09:30:00Z" data-race-end="2026-12-06T23:59:59Z" style="background-color: #fff8e1;">
                     <td>23</td>
                     <td>4-6 dicembre</td>
                     <td>Abu Dhabi</td>
@@ -442,6 +446,7 @@
 
         <script type="module" src="circuit3d.js"></script>
         <script src="f1-countdown.js"></script>
+        <script src="stagione.js" defer></script>
     </body>
 
 </html>

@@ -72,6 +72,8 @@
           : "La stagione 2026 è terminata";
       status.classList.toggle("is-live", state === "live");
     }
+    updateCalendarLists(now);
+    updateCalendarTable(now);
     if (!countdown) {
       return;
     }
@@ -95,6 +97,80 @@
       "<div><strong>" + pad(hours) + "</strong><span>ORE</span></div>" +
       "<div><strong>" + pad(minutes) + "</strong><span>MIN</span></div>" +
       "<div><strong>" + pad(seconds) + "</strong><span>SEC</span></div>";
+  }
+
+  function updateCalendarLists(now) {
+    var items = document.querySelectorAll(".calendar-list li[data-race-start][data-race-end]");
+    if (!items.length) return;
+    var nextAssigned = false;
+
+    items.forEach(function (item) {
+      var start = new Date(item.dataset.raceStart);
+      var end = new Date(item.dataset.raceEnd);
+      var meta = item.querySelector("[data-race-meta]");
+      var circuit = item.dataset.raceCircuit || "";
+      var result = item.dataset.raceResult || "";
+      var defaultTag = item.dataset.raceDefault || "In programma";
+
+      item.classList.remove("is-completed", "is-live", "is-next");
+
+      if (now > end) {
+        item.classList.add("is-completed");
+        if (meta) {
+          meta.textContent = result ? result + " · Concluso" : (circuit ? circuit + " · Concluso" : "Concluso");
+        }
+      } else if (now >= start && now <= end) {
+        item.classList.add("is-live");
+        nextAssigned = true;
+        if (meta) {
+          meta.textContent = (circuit ? circuit + " · " : "") + "In corso";
+        }
+      } else if (!nextAssigned) {
+        item.classList.add("is-next");
+        nextAssigned = true;
+        if (meta) {
+          meta.textContent = (circuit ? circuit + " · " : "") + "Prossimo";
+        }
+      } else {
+        if (meta) {
+          meta.textContent = (circuit ? circuit + " · " : "") + defaultTag;
+        }
+      }
+    });
+  }
+
+  function updateCalendarTable(now) {
+    var rows = document.querySelectorAll("tr[data-race-round][data-race-start][data-race-end]");
+    if (!rows.length) return;
+    var nextAssigned = false;
+
+    rows.forEach(function (row) {
+      var round = row.dataset.raceRound;
+      var start = new Date(row.dataset.raceStart);
+      var end = new Date(row.dataset.raceEnd);
+      var firstCell = row.querySelector("td");
+      if (!firstCell) return;
+
+      if (now > end) {
+        row.style.backgroundColor = "#f0f8f0";
+        row.style.border = "";
+        firstCell.textContent = round;
+      } else if (now >= start && now <= end) {
+        row.style.backgroundColor = "#fff8e1";
+        row.style.border = "2px solid #CC0000";
+        firstCell.textContent = round + " (In corso)";
+        nextAssigned = true;
+      } else if (!nextAssigned) {
+        row.style.backgroundColor = "#fff8e1";
+        row.style.border = "2px solid #CC0000";
+        firstCell.textContent = round + " (Prossimo)";
+        nextAssigned = true;
+      } else {
+        row.style.backgroundColor = "#fff8e1";
+        row.style.border = "";
+        firstCell.textContent = round;
+      }
+    });
   }
 
   function start() {

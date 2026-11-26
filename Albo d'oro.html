@@ -5,13 +5,17 @@
     <head>
         <title>Albo d'oro</title>
         <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="theme-color" content="#CC0000">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="media/pwa-icon-192.png">
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-Content-Type-Options" content="nosniff">
         <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://ajax.googleapis.com https://cdn.jsdelivr.net https://cdn.voiceflow.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://general-runtime.voiceflow.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com;">
         <link rel="stylesheet" type="text/css" href="Albo d'oro.css">
         <link rel="stylesheet" type="text/css" href="F1.css">
-        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js" crossorigin="anonymous"></script>
         <script src="theme.js"></script>
 </head>
      
@@ -1212,7 +1216,7 @@
                       rotation-per-second="8deg"
                       camera-orbit="0deg 75deg auto"
                       shadow-intensity="1"
-                      exposure="1"
+                      exposure="1" environment-image="neutral" tone-mapping="aces"
                       touch-action="pan-y">
                     </model-viewer>
                     <figcaption>Gilles Villeneuve</figcaption>
@@ -1229,7 +1233,7 @@
                       rotation-per-second="8deg"
                       camera-orbit="0deg 75deg auto"
                       shadow-intensity="1"
-                      exposure="1"
+                      exposure="1" environment-image="neutral" tone-mapping="aces"
                       touch-action="pan-y">
                     </model-viewer>
                     <figcaption>Max Verstappen<br><span>GP d'Austria 2018</span></figcaption>
@@ -1246,7 +1250,7 @@
                       rotation-per-second="8deg"
                       camera-orbit="0deg 75deg auto"
                       shadow-intensity="1"
-                      exposure="1"
+                      exposure="1" environment-image="neutral" tone-mapping="aces"
                       touch-action="pan-y">
                     </model-viewer>
                     <figcaption>Michael Schumacher<br><span>2002</span></figcaption>
