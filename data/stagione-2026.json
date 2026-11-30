@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "29 Novembre 2026",
+  "ultimo_aggiornamento": "30 Novembre 2026",
   "calendario": [
     {
       "id": "aus-2026",
@@ -215,8 +215,8 @@
       "pilota": "A. K. Antonelli",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 402,
-      "vittorie": 9,
+      "punti": 427,
+      "vittorie": 10,
       "podi": 0,
       "pole": 0
     },
@@ -225,37 +225,37 @@
       "pilota": "M. Verstappen",
       "team": "Red Bull",
       "colore": "#3671C6",
-      "punti": 304,
+      "punti": 316,
       "vittorie": 4,
       "podi": 11,
       "pole": 5
     },
     {
       "pos": 3,
-      "pilota": "L. Hamilton",
-      "team": "Ferrari",
-      "colore": "#E80020",
-      "punti": 267,
-      "vittorie": 1,
-      "podi": 10,
-      "pole": 3
-    },
-    {
-      "pos": 4,
       "pilota": "G. Russell",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 264,
+      "punti": 282,
       "vittorie": 3,
       "podi": 9,
       "pole": 2
+    },
+    {
+      "pos": 4,
+      "pilota": "L. Hamilton",
+      "team": "Ferrari",
+      "colore": "#E80020",
+      "punti": 275,
+      "vittorie": 1,
+      "podi": 10,
+      "pole": 3
     },
     {
       "pos": 5,
       "pilota": "L. Norris",
       "team": "McLaren",
       "colore": "#FF8000",
-      "punti": 264,
+      "punti": 274,
       "vittorie": 3,
       "podi": 8,
       "pole": 2
@@ -265,7 +265,7 @@
       "pilota": "C. Leclerc",
       "team": "Ferrari",
       "colore": "#E80020",
-      "punti": 250,
+      "punti": 256,
       "vittorie": 1,
       "podi": 8,
       "pole": 3
@@ -275,7 +275,7 @@
       "pilota": "O. Piastri",
       "team": "McLaren",
       "colore": "#FF8000",
-      "punti": 167,
+      "punti": 182,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
@@ -285,7 +285,7 @@
       "pilota": "I. Hadjar",
       "team": "Red Bull",
       "colore": "#3671C6",
-      "punti": 122,
+      "punti": 126,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
@@ -295,7 +295,7 @@
       "pilota": "L. Lawson",
       "team": "RB",
       "colore": "#6692FF",
-      "punti": 89,
+      "punti": 91,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
