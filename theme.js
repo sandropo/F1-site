@@ -229,8 +229,6 @@
     }
   }
 
-  loadVoiceflowChat();
-
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () {
       addThemeSwitch();
