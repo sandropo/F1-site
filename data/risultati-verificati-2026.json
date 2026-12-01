@@ -1,6 +1,172 @@
 {
   "schema_version": 1,
-  "descrizione": "Risultati usati per il punteggio pronostici. Una gara assegna punti solo se verificato è true e podio, poleman e giroVeloce sono completi. Non inserire dati senza verifica da fonte ufficiale.",
-  "fonte_regola": "FIA / Formula 1: risultati ufficiali della sessione",
-  "gare": {}
+  "descrizione": "Risultati ufficiali usati per il calcolo punteggi pronostici 2026. Una gara assegna punti ed entra nello stato Conclusa solo se verificato è true e podio (3 piloti distinti), poleman e giroVeloce sono completi.",
+  "fonte_regola": "Archivio stagione 2026 (ultimo_risultato_ufficiale) · Nessun dato mancante inventato",
+  "gare": {
+    "aus-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "chn-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "jpn-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "mia-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "can-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "mon-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "esp-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "aut-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "gbr-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "bel-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "hun-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "ned-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "ita-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "mad-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "aze-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "bhr-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "sgp-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "usa-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "mex-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (2°, 3°, poleman, giro veloce) non presenti in stagione-2026.json"
+    },
+    "sap-2026": {
+      "podio": [
+        "L. Hamilton",
+        "M. Verstappen",
+        "G. Russell"
+      ],
+      "poleman": "L. Norris",
+      "giroVeloce": "A. K. Antonelli",
+      "verificato": true,
+      "fonte": "data/stagione-2026.json (ultimo_risultato_ufficiale)"
+    },
+    "lvg-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Dati completi (poleman e giro veloce) non presenti; fonti interne riportano dati parziali"
+    },
+    "qat-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "In attesa di risultati ufficiali verificati"
+    },
+    "abu-2026": {
+      "podio": [],
+      "poleman": null,
+      "giroVeloce": null,
+      "verificato": false,
+      "nota": "Gara in programma (06 DIC 2026)"
+    }
+  }
 }

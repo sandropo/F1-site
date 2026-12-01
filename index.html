@@ -85,11 +85,31 @@
             </aside>
         </section>
 
-        <section class="home-section pronostici-section" aria-labelledby="pronostici-title">
-            <div class="section-heading"><h2 id="pronostici-title">PRONOSTICI 2026</h2><span class="eyebrow">IL TUO PRONOSTICO, GP PER GP</span></div>
-            <p class="pronostici-rules">Punteggio configurabile: posizione esatta 5 punti; pilota sul podio ma in posizione diversa 2; en-plein del podio +3; poleman +3; giro veloce +2. I punti vengono assegnati solo con risultati completi marcati come verificati.</p>
-            <p id="pronostici-status" class="pronostici-status" role="status" aria-live="polite"></p>
-            <div id="pronostici-gp" class="pronostici-grid" aria-label="Pronostici per Gran Premio"></div>
+        <section class="home-section pronostici-section pronostici-compact" id="pronostici" data-pronostici-mode="compact" aria-labelledby="pronostici-title">
+            <div class="section-heading">
+                <div>
+                    <h2 id="pronostici-title">PRONOSTICI 2026</h2>
+                    <span class="eyebrow">IL TUO PRONOSTICO, GP PER GP</span>
+                </div>
+                <a class="text-link" href="10-finali-f1.html#pronostici">Vista completa in 10 finali F1 →</a>
+            </div>
+            <div id="pronostici-compact-bar" class="pronostici-compact-bar" aria-live="polite"></div>
+            <div id="pronostici-drawer" class="pronostici-drawer" aria-hidden="true" inert>
+                <div class="pronostici-drawer-inner">
+                    <div id="pronostici-countdown-bar" class="pronostici-countdown-bar" aria-label="Countdown alla partenza del Gran Premio selezionato"></div>
+                    <div id="pronostici-summary" class="pronostici-summary" aria-label="Riepilogo pronostici e punteggio"></div>
+                    <div class="pronostici-toolbar">
+                        <details class="pronostici-rules-panel" id="pronostici-rules-panel">
+                            <summary>Regolamento e configurazione punteggio</summary>
+                            <div id="pronostici-rules-content" class="pronostici-rules-content"></div>
+                        </details>
+                        <div id="pronostici-tools" class="pronostici-tools" aria-label="Esporta o importa pronostici"></div>
+                    </div>
+                    <p id="pronostici-status" class="pronostici-status" role="status" aria-live="polite"></p>
+                    <div id="pronostici-filters" class="pronostici-filters" role="group" aria-label="Filtra Gran Premi per stato"></div>
+                    <div id="pronostici-gp" class="pronostici-grid" aria-label="Pronostici per Gran Premio"></div>
+                </div>
+            </div>
         </section>
 
         <section class="home-section wheel-section" id="volante" aria-labelledby="wheel-title">
