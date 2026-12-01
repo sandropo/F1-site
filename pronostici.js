@@ -642,16 +642,13 @@ async function inizializza() {
     if (!compactBarEl) return;
     compactBarEl.replaceChildren();
 
-    const gara = calendario.find((g) => g.id === selectedRaceId) || trovaProssimoGp(now);
+    const gara = trovaProssimoGp(now);
     if (!gara) return;
 
     const res = gareRisultati[gara.id] || {};
     const state = statoGara(gara, res, now);
     const stateClass = state === STATO.APERTA ? "is-open" : state === STATO.BLOCCATA ? "is-locked" : "is-done";
     const p = pronostici[gara.id];
-
-    const mainCol = document.createElement("div");
-    mainCol.className = "pronostici-compact-main";
 
     const topRow = document.createElement("div");
     topRow.className = "pronostici-compact-top";
@@ -666,53 +663,18 @@ async function inizializza() {
 
     topRow.append(title, badge);
 
-    const subRow = document.createElement("div");
-    subRow.className = "pronostici-compact-sub";
-
-    const dateSpan = document.createElement("span");
-    dateSpan.textContent = `${gara.circuito} · ${formatDataItaliana(gara.data_iso)}`;
-
-    const countdownSpan = document.createElement("span");
-    countdownSpan.className = `pronostici-countdown-clock ${stateClass === "is-open" ? "is-open" : stateClass === "is-locked" ? "is-locked" : ""}`;
-    countdownSpan.dataset.countdownFor = gara.id;
-    countdownSpan.textContent = creaTestoCountdown(gara, state, now);
-
     const scoreSpan = document.createElement("span");
     scoreSpan.className = "pronostici-compact-score";
     const scoreStrong = document.createElement("strong");
     scoreStrong.textContent = `${stats.totalePunti} pt`;
     scoreSpan.append(document.createTextNode("Totale stagione: "), scoreStrong);
 
-    subRow.append(dateSpan, countdownSpan, scoreSpan);
-    mainCol.append(topRow, subRow);
+    topRow.append(scoreSpan);
 
     const picksCol = document.createElement("div");
     picksCol.className = "pronostici-compact-picks";
     if (p) {
-      const ul = document.createElement("ul");
-      ul.className = "pronostici-mini-picks";
-      [
-        ["1°", p.podio[0]],
-        ["2°", p.podio[1]],
-        ["3°", p.podio[2]],
-        ["Pole", p.poleman],
-        ["GV", p.giroVeloce]
-      ].forEach(([lbl, driverId]) => {
-        const li = document.createElement("li");
-        const k = document.createElement("span");
-        k.className = "pronostici-mini-label";
-        k.textContent = lbl;
-        li.append(k, creaBadgePilota(driverId));
-        ul.append(li);
-      });
-      picksCol.append(ul);
-    } else {
-      const empty = document.createElement("p");
-      empty.className = "pronostici-compact-empty";
-      empty.textContent = state === STATO.APERTA
-        ? "Nessun pronostico salvato per il prossimo GP."
-        : "Nessun pronostico registrato per questo GP.";
-      picksCol.append(empty);
+      picksCol.textContent = `Podio: ${p.podio.map(nomePilota).join(" - ")}`;
     }
 
     const toggleBtn = document.createElement("button");
@@ -720,15 +682,15 @@ async function inizializza() {
     toggleBtn.className = "pronostico-btn is-primary pronostici-toggle-btn";
     toggleBtn.setAttribute("aria-expanded", String(isDrawerOpen));
     toggleBtn.setAttribute("aria-controls", "pronostici-drawer");
-    toggleBtn.textContent = isDrawerOpen ? "Chiudi" : "Fai pronostico";
+    toggleBtn.textContent = isDrawerOpen ? "Chiudi ▲" : "Fai pronostico ▼";
     toggleBtn.addEventListener("click", () => {
       isDrawerOpen = !isDrawerOpen;
       syncDrawerState();
       toggleBtn.setAttribute("aria-expanded", String(isDrawerOpen));
-      toggleBtn.textContent = isDrawerOpen ? "Chiudi" : "Fai pronostico";
+      toggleBtn.textContent = isDrawerOpen ? "Chiudi ▲" : "Fai pronostico ▼";
     });
 
-    compactBarEl.append(mainCol, picksCol, toggleBtn);
+    compactBarEl.append(topRow, picksCol, toggleBtn);
   }
 
   function renderCountdownBar(now) {
