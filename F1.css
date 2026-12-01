@@ -5290,6 +5290,23 @@ body:not(.home-page) .season-table-scroll > table {
   text-align: left;
 }
 
+.pronostici-sidebar {
+  min-width: 0;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+.pronostici-sidebar .pronostici-grid,
+.pronostici-sidebar .pronostico-form,
+.pronostici-sidebar .pronostici-toolbar {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pronostici-sidebar #pronostici-summary[hidden],
+.pronostici-sidebar #pronostici-filters[hidden] {
+  display: none;
+}
+
 html[data-theme="light"] .pronostici-section {
   --pr-open: #15803d;
   --pr-open-bg: rgba(21, 128, 61, 0.11);

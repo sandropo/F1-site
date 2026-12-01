@@ -352,6 +352,10 @@ async function inizializza() {
   const summaryEl = document.getElementById("pronostici-summary");
   const rulesContentEl = document.getElementById("pronostici-rules-content");
   const filtersEl = document.getElementById("pronostici-filters");
+  if (isSingleMode) {
+    if (summaryEl) summaryEl.hidden = true;
+    if (filtersEl) filtersEl.hidden = true;
+  }
 
   const storage = getSafeStorage();
   const store = creaStore(storage, STORAGE_KEY);
