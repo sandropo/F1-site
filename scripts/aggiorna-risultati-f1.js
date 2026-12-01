@@ -9,7 +9,13 @@ const SEASON_FILE = path.join(DATA_DIR, "stagione-2026.json");
 const API_BASE = "https://api.jolpi.ca/ergast/f1/current/last";
 
 async function leggiJson(url) {
-  const response = await fetch(url);
+  const response = await fetch(url, {
+    headers: {
+      "User-Agent": "ParcoChiusoF1Blog/1.0 (https://sandropo.github.io/F1-site/)",
+      Accept: "application/json"
+    },
+    signal: AbortSignal.timeout(20000)
+  });
   if (!response.ok) throw new Error(`API Jolpica: risposta HTTP ${response.status}`);
   return response.json();
 }
