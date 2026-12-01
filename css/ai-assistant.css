@@ -1,0 +1,136 @@
+[data-parco-chiuso-ai-assistant="true"] {
+  --parco-ai-launcher-bottom: calc(20px + env(safe-area-inset-bottom));
+  z-index: 10000 !important;
+}
+
+[data-parco-chiuso-ai-assistant="true"][data-parco-homepage="true"] {
+  --parco-ai-launcher-bottom: calc(92px + env(safe-area-inset-bottom));
+}
+
+.vfrc-widget,
+.vfrc-launcher__container {
+  z-index: 10000 !important;
+}
+
+.vfrc-launcher__container {
+  position: fixed !important;
+  right: max(20px, env(safe-area-inset-right)) !important;
+  bottom: var(--parco-ai-launcher-bottom, calc(20px + env(safe-area-inset-bottom))) !important;
+}
+
+.vfrc-launcher {
+  width: 60px !important;
+  height: 60px !important;
+  min-width: 60px !important;
+  padding: 8px !important;
+  border: 2px solid #e10600 !important;
+  border-radius: 50% !important;
+  background: #17191e !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .35), 0 0 0 5px rgba(225, 6, 0, .12) !important;
+  transition: transform .25s ease, box-shadow .25s ease !important;
+}
+
+.vfrc-launcher:hover,
+.vfrc-launcher:focus-visible {
+  transform: translateY(-3px) scale(1.04) !important;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .45), 0 0 0 7px rgba(225, 6, 0, .16) !important;
+}
+
+.vfrc-launcher:focus-visible {
+  outline: 3px solid #fff !important;
+  outline-offset: 3px !important;
+}
+
+.vfrc-launcher--media {
+  width: 35px !important;
+  height: 35px !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border-radius: 50% !important;
+  background: #17191e !important;
+}
+
+.vfrc-launcher--media img {
+  width: 35px !important;
+  height: 35px !important;
+  object-fit: contain !important;
+}
+
+.vfrc-launcher__label {
+  display: none !important;
+}
+
+.vfrc-header,
+.vfrc-footer {
+  background: #17191e !important;
+  border-color: #e10600 !important;
+  color: #f3f4f6 !important;
+}
+
+.vfrc-header--title,
+.vfrc-assistant-info--title {
+  color: #f3f4f6 !important;
+}
+
+.vfrc-chat {
+  background: #101216 !important;
+}
+
+.vfrc-system-response .vfrc-message {
+  background: #272a31 !important;
+  color: #f3f4f6 !important;
+}
+
+.vfrc-user-response .vfrc-message {
+  background: #e10600 !important;
+  color: #fff !important;
+}
+
+.vfrc-chat-input {
+  border: 1px solid #3a3d45 !important;
+  background: #17191e !important;
+  color: #f3f4f6 !important;
+}
+
+.vfrc-chat-input::placeholder {
+  color: #a1a3a8 !important;
+}
+
+.vfrc-widget,
+.vfrc-widget * {
+  font-family: Inter, Arial, Helvetica, sans-serif !important;
+}
+
+.vfrc-widget h1,
+.vfrc-widget h2,
+.vfrc-widget h3,
+.vfrc-widget h4,
+.vfrc-widget h5,
+.vfrc-widget h6,
+.vfrc-widget [role="heading"] {
+  font-family: "Barlow Condensed", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif !important;
+}
+
+.vfrc-widget input,
+.vfrc-widget textarea,
+.vfrc-widget button {
+  font-family: Inter, Arial, Helvetica, sans-serif !important;
+}
+
+@media (max-width: 480px) {
+  .vfrc-launcher__container {
+    right: max(14px, env(safe-area-inset-right)) !important;
+  }
+
+  .vfrc-launcher {
+    width: 56px !important;
+    height: 56px !important;
+    min-width: 56px !important;
+  }
+
+  .vfrc-launcher--media,
+  .vfrc-launcher--media img {
+    width: 33px !important;
+    height: 33px !important;
+  }
+}
