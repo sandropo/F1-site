@@ -155,11 +155,16 @@
       "nota": "Dati completi (poleman e giro veloce) non presenti; fonti interne riportano dati parziali"
     },
     "qat-2026": {
-      "podio": [],
-      "poleman": null,
-      "giroVeloce": null,
-      "verificato": false,
-      "nota": "In attesa di risultati ufficiali verificati"
+      "gp_id": "qat-2026",
+      "gp_nome": "Gran Premio del Qatar",
+      "podio": [
+        "A. K. Antonelli",
+        "G. Russell",
+        "O. Piastri"
+      ],
+      "poleman": "G. Russell",
+      "giroVeloce": "A. K. Antonelli",
+      "verificato": true
     },
     "abu-2026": {
       "podio": [],
