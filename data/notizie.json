@@ -1,101 +1,101 @@
 {
-  "ultimo_aggiornamento": "01 DICEMBRE 2026",
+  "ultimo_aggiornamento": "1 DICEMBRE 2026",
   "articoli": [
     {
       "id": "1",
       "categoria": "NOTIZIE",
-      "data": "01 DICEMBRE 2026",
-      "titolo": "Antonelli entra nel club dei piloti con dieci vittorie in una stagione",
-      "riassunto": "Il successo di Lusail è la decima vittoria stagionale di Antonelli e lo inserisce nel gruppo dei piloti con almeno dieci trionfi in un campionato.",
+      "data": "29 NOVEMBRE 2026",
+      "titolo": "Antonelli domina il Qatar: decima vittoria stagionale",
+      "riassunto": "Il campione del mondo batte George Russell di 31,476 secondi, dopo che i detriti danneggiano la Mercedes del compagno. Oscar Piastri completa il podio.",
       "paragrafi": [
-        "La vittoria conquistata in Qatar ha portato a dieci il bottino stagionale di Andrea Kimi Antonelli. L’articolo ufficiale di Formula 1 colloca il pilota Mercedes nel gruppo di chi ha ottenuto almeno dieci successi in un solo campionato.",
-        "Il primo trionfo dell’italiano è arrivato al Gran Premio di Cina, alla seconda tappa della stagione. A quello sono seguite vittorie in Giappone, Miami, Canada e Monaco, in una striscia di cinque successi consecutivi.",
-        "La decima affermazione è arrivata a Lusail, dove Antonelli ha superato il compagno George Russell con un margine superiore ai trenta secondi. Il risultato aggiunge un nuovo capitolo a una stagione che lo ha già visto conquistare il titolo mondiale."
+        "Kimi Antonelli ha vinto il Gran Premio del Qatar, conquistando il suo decimo successo della stagione. Il pilota Mercedes ha preceduto il compagno di squadra George Russell e Oscar Piastri, terzo con la McLaren.",
+        "Russell era partito dalla pole e aveva mantenuto la testa della corsa nelle fasi iniziali. La sua Mercedes ha però raccolto detriti già al secondo giro, riportando danni al fondo: il team ha tentato di rimuoverli durante il pit stop, senza riuscirci del tutto.",
+        "Antonelli ha tagliato il traguardo con 31,476 secondi di vantaggio su Russell. Piastri ha chiuso a 33,017 secondi dal vincitore, davanti a Max Verstappen e Lando Norris. I dati e l’ordine d’arrivo sono riportati nel resoconto ufficiale di Formula 1."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
     },
     {
       "id": "2",
       "categoria": "NOTIZIE",
-      "data": "01 DICEMBRE 2026",
-      "titolo": "Abu Dhabi, gli orari del weekend che chiude la stagione",
-      "riassunto": "La Formula 1 torna a Yas Marina dal 4 al 6 dicembre: la gara è in programma domenica alle 17:00 locali.",
+      "data": "29 NOVEMBRE 2026",
+      "titolo": "Ferrari si assicura il secondo posto nel Mondiale Costruttori",
+      "riassunto": "A Lusail Hamilton e Leclerc chiudono sesto e settimo: il risultato basta alla Scuderia per blindare la seconda posizione in classifica.",
       "paragrafi": [
-        "Il Gran Premio di Abu Dhabi, ultima gara del Mondiale 2026, si disputa sul circuito di Yas Marina dal 4 al 6 dicembre. Le prime prove libere iniziano venerdì alle 13:30 ora locale.",
-        "La terza sessione di prove è prevista sabato alle 14:30, prima delle qualifiche delle 18:00. La gara scatterà domenica 6 dicembre alle 17:00 e si svilupperà su 58 giri.",
-        "La guida ufficiale di Formula 1 riepiloga anche le opzioni per seguire le sessioni: F1 TV e il live timing su F1.com e sull’app. Gli orari indicati sono quelli locali di Abu Dhabi."
+        "Il sesto posto di Lewis Hamilton e il settimo di Charles Leclerc al Gran Premio del Qatar hanno garantito alla Ferrari il secondo posto nel Mondiale Costruttori, alle spalle della Mercedes.",
+        "La gara dei piloti Ferrari è stata condizionata da episodi diversi. La squadra non è riuscita a richiamarli ai box durante una Virtual Safety Car; alla ripartenza Hamilton ha avuto un problema al volante, mentre Leclerc ha perso tempo con una sosta lenta.",
+        "Nel finale Leclerc si è avvicinato al compagno, ma il team ha chiesto ai due di mantenere le posizioni. Entrambi hanno riconosciuto le difficoltà di passo della vettura a Lusail, celebrando comunque il risultato ottenuto in campionato."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
-      "tema": "generale",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7"
+      "tema": "ferrari",
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
     },
     {
       "id": "3",
       "categoria": "NOTIZIE",
-      "data": "30 NOVEMBRE 2026",
-      "titolo": "Bortoleto a punti in Qatar: Audi si avvicina alla Haas",
-      "riassunto": "Il decimo posto del brasiliano vale un punto e porta Audi a due lunghezze dalla Haas nella sfida per il settimo posto tra i costruttori.",
+      "data": "29 NOVEMBRE 2026",
+      "titolo": "Russell: «Non doveva andare così» dopo i danni in Qatar",
+      "riassunto": "Il pilota Mercedes era al comando dopo la partenza dalla pole, ma i detriti raccolti in pista hanno compromesso la sua gara.",
       "paragrafi": [
-        "Gabriel Bortoleto ha chiuso decimo il Gran Premio del Qatar, conquistando un punto per Audi. Il risultato porta la squadra a quota 29 punti nella classifica costruttori.",
-        "In vista dell’ultima gara ad Abu Dhabi, Audi è a due punti dalla Haas nella lotta per il settimo posto. Il piazzamento di Bortoleto riapre il confronto tra le due squadre.",
-        "Nell’intervista pubblicata da Formula 1, il pilota brasiliano ha commentato il lavoro del team e il risultato ottenuto a Lusail. Il punto raccolto rende decisivo il finale di stagione per la posizione in classifica."
+        "George Russell ha concluso secondo il Gran Premio del Qatar, a 31,476 secondi dal compagno di squadra Kimi Antonelli. Il britannico aveva preso il via dalla pole position e guidato la corsa nelle prime fasi.",
+        "Al secondo giro Russell ha attraversato detriti lasciati in pista dopo un contatto tra Arvid Lindblad e Liam Lawson. La sua Mercedes ha riportato danni al fondo; durante una lunga sosta il team ha provato a rimuovere i frammenti, ma non è riuscito a liberare completamente la vettura.",
+        "Dopo la gara Russell ha definito l’episodio un’altra occasione sfortunata in una stagione difficile. Ha comunque riconosciuto il lavoro della squadra e la prestazione di Antonelli, sottolineando che il risultato non rispecchiava il potenziale della sua gara."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
-      "tema": "generale",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+      "tema": "mercedes",
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
     },
     {
       "id": "4",
       "categoria": "NOTIZIE",
-      "data": "30 NOVEMBRE 2026",
-      "titolo": "Alpine, Qatar senza punti: Gasly e Colapinto analizzano la gara",
-      "riassunto": "I due piloti raccontano le difficoltà del team a Lusail: Colapinto ha prolungato il primo stint, ma Alpine non è entrata in zona punti.",
+      "data": "1 DICEMBRE 2026",
+      "titolo": "Le valutazioni di Formula 1 dopo il weekend in Qatar",
+      "riassunto": "Antonelli e Russell condividono la vetta delle Power Rankings ufficiali; Piastri è tra i piloti più convincenti secondo la giuria.",
       "paragrafi": [
-        "Pierre Gasly e Franco Colapinto hanno concluso il Gran Premio del Qatar fuori dalla zona punti. L’analisi pubblicata da Formula 1 raccoglie le loro valutazioni su una gara difficile per Alpine.",
-        "Colapinto è stato uno dei due piloti a partire con le gomme dure e ha allungato il primo stint, arrivando temporaneamente fino alla sesta posizione. La strategia non è bastata per concludere tra i primi dieci.",
-        "Gasly ha descritto la prestazione come peggiore di quanto il team si aspettasse. Il resoconto ufficiale riporta le difficoltà di entrambi i piloti nel corso del weekend di Lusail."
+        "La rubrica Power Rankings di Formula 1 ha pubblicato il bilancio del Gran Premio del Qatar il 1° dicembre. I giudici hanno valutato i piloti per la prestazione del weekend, tenendo conto del rendimento individuale rispetto alla vettura a disposizione.",
+        "George Russell e Kimi Antonelli condividono la vetta della graduatoria della gara. Il britannico ha ottenuto la pole e il secondo posto nonostante i danni alla Mercedes; Antonelli ha trasformato il passo della vettura nella sua decima vittoria dell’anno.",
+        "Oscar Piastri compare tra i migliori dopo aver conquistato il terzo posto e il secondo podio consecutivo. La valutazione mette in evidenza anche la rimonta di Gabriel Bortoleto, decimo al traguardo con l’Audi."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "generale",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp"
     },
     {
       "id": "5",
       "categoria": "NOTIZIE",
-      "data": "30 NOVEMBRE 2026",
-      "titolo": "Bearman: la strategia Haas ha compromesso i punti in Qatar",
-      "riassunto": "Dopo aver sfiorato la top ten in qualifica, il britannico ha chiuso undicesimo e ha indicato nella strategia un’occasione mancata.",
+      "data": "29 NOVEMBRE 2026",
+      "titolo": "Dunne vince in Qatar e passa al comando della Formula 2",
+      "riassunto": "Il pilota Rodin Motorsport conquista la Feature Race e arriva al finale di Abu Dhabi con sei punti di vantaggio su Nikola Tsolov.",
       "paragrafi": [
-        "Ollie Bearman ha terminato undicesimo il Gran Premio del Qatar, appena fuori dalla zona punti. In qualifica il pilota Haas aveva centrato un giro che lo aveva portato a ridosso dei primi dieci.",
-        "Secondo il resoconto di Formula 1, la strategia di gara ha pesato sul risultato: una vettura rivale si è fermata dopo dieci giri, influenzando le possibilità di Bearman di inserirsi nella top ten.",
-        "Dopo la gara, il britannico ha giudicato l’occasione sprecata. L’articolo ufficiale raccoglie la sua analisi della strategia e del risultato in vista dell’ultimo appuntamento stagionale."
+        "Alexander Dunne ha vinto la Feature Race di Formula 2 in Qatar e si è portato in testa alla classifica piloti. Partito terzo, è salito al secondo posto nelle prime fasi e ha sfruttato una Safety Car al settimo giro per guadagnare la posizione su Gabriele Minì.",
+        "Dopo una breve interruzione con bandiera rossa, Dunne ha attraversato il traffico e ha vinto con 3,3 secondi di margine. Noel León ha chiuso secondo, davanti a Oliver Goethe.",
+        "Il pilota irlandese dell’Academy Alpine arriva all’ultima prova con 219 punti, sei in più di Nikola Tsolov, sesto in Qatar. La gara conclusiva della stagione di Formula 2 si svolgerà ad Abu Dhabi dal 4 al 6 dicembre."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "generale",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn"
     },
     {
       "id": "6",
-      "categoria": "NOTIZIE",
-      "data": "29 NOVEMBRE 2026",
-      "titolo": "Antonelli vince in Qatar davanti a Russell e Piastri",
-      "riassunto": "Il campione Mercedes conquista la decima vittoria del 2026; Russell chiude secondo dopo una gara condizionata dai danni alla vettura.",
+      "categoria": "STORIA",
+      "data": "1 DICEMBRE 2026",
+      "titolo": "Antonelli entra nel gruppo dei piloti con dieci vittorie in un anno",
+      "riassunto": "Il successo in Qatar è il decimo del 2026 per il campione italiano, che raggiunge un traguardo riservato a pochi piloti nella storia della Formula 1.",
       "paragrafi": [
-        "Andrea Kimi Antonelli ha vinto il Gran Premio del Qatar, 57 giri a Lusail, davanti al compagno di squadra George Russell e a Oscar Piastri. Per il pilota Mercedes è il decimo successo della stagione.",
-        "Russell era partito dalla pole e aveva guidato la gara nelle fasi iniziali. Sulla sua vettura è rimasto incastrato un detrito, che ha danneggiato il fondo e complicato la seconda sosta ai box.",
-        "Antonelli ha tagliato il traguardo con oltre 31 secondi di vantaggio. Max Verstappen ha chiuso quarto: il risultato ha confermato il pilota Red Bull al secondo posto nel Mondiale."
+        "Con la vittoria a Lusail, Kimi Antonelli ha raggiunto quota dieci successi nel 2026. Formula 1 ricorda che il pilota Mercedes è entrato nel gruppo ristretto di chi ha ottenuto almeno dieci vittorie in una singola stagione.",
+        "Tutti i dieci successi in carriera di Antonelli sono arrivati quest’anno. La prima vittoria è stata in Cina, al secondo appuntamento della stagione; in Qatar ha poi conquistato il decimo successo, con oltre trenta secondi di vantaggio su George Russell.",
+        "La rassegna ufficiale ripercorre anche le stagioni di Michael Schumacher, Sebastian Vettel e Lewis Hamilton in cui hanno raggiunto o superato la doppia cifra di vittorie. Il risultato di Antonelli si inserisce così in un confronto storico con alcuni dei campioni più vincenti della categoria."
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
-      "fonte_nome": "Formula1.com",
-      "fonte_url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+      "fonte_nome": "Formula 1",
+      "fonte_url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
     }
   ]
 }
