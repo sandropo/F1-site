@@ -343,6 +343,7 @@ async function inizializza() {
 
   const sectionEl = document.getElementById("pronostici") || host.closest(".pronostici-section");
   const isCompactMode = sectionEl?.dataset.pronosticiMode === "compact";
+  const isSingleRaceMode = sectionEl?.dataset.pronosticiMode === "single";
   const compactBarEl = document.getElementById("pronostici-compact-bar");
   const drawerEl = document.getElementById("pronostici-drawer");
   const countdownBarEl = document.getElementById("pronostici-countdown-bar");
@@ -351,6 +352,10 @@ async function inizializza() {
   const summaryEl = document.getElementById("pronostici-summary");
   const rulesContentEl = document.getElementById("pronostici-rules-content");
   const filtersEl = document.getElementById("pronostici-filters");
+  if (isSingleRaceMode) {
+    if (summaryEl) summaryEl.hidden = true;
+    if (filtersEl) filtersEl.hidden = true;
+  }
 
   const storage = getSafeStorage();
   const store = creaStore(storage, STORAGE_KEY);
@@ -722,6 +727,10 @@ async function inizializza() {
     select.value = gara.id;
     select.addEventListener("change", () => {
       selectedRaceId = select.value;
+      if (isSingleRaceMode) {
+        render();
+        return;
+      }
       renderCountdownBar(Date.now());
       renderCompactBar(calcolaStatistiche(Date.now()), Date.now());
     });
@@ -867,9 +876,12 @@ async function inizializza() {
       return { gara, res, state, startMs: Date.parse(gara.data_iso) };
     });
 
-    const visibili = ordinaGare(
-      filtroAttivo === "TUTTE" ? arricchite : arricchite.filter((item) => item.state === filtroAttivo)
-    );
+    const gareVisibili = isSingleRaceMode
+      ? arricchite.filter((item) => item.gara.id === selectedRaceId)
+      : filtroAttivo === "TUTTE"
+        ? arricchite
+        : arricchite.filter((item) => item.state === filtroAttivo);
+    const visibili = ordinaGare(gareVisibili);
 
     host.replaceChildren();
     if (!visibili.length) {
