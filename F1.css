@@ -664,9 +664,26 @@ video {
   display: block;
   width: 100%;
   height: 190px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   background: #111;
   border-radius: 6px;
+}
+
+.history-feature-photo {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .history-feature-photo {
+    float: none !important;
+    width: 100% !important;
+    height: auto;
+    margin: 0 0 16px !important;
+  }
 }
 
 .finale-card figcaption {
