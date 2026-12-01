@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Fotografia non disponibile</title>
+  <desc id="description">Sfondo scuro con una striscia rossa per il sito Parco Chiuso Formula 1.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111317"/>
+      <stop offset="1" stop-color="#292d33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <path d="M0 548 1200 250v118L0 666z" fill="#d00000" opacity=".8"/>
+  <path d="M0 592 1200 294" fill="none" stroke="#f4f3f0" stroke-opacity=".35" stroke-width="3"/>
+  <text x="64" y="106" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="4">PARCO CHIUSO · FORMULA 1</text>
+  <text x="64" y="475" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700">FOTOGRAFIA NON DISPONIBILE</text>
+</svg>
