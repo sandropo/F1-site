@@ -343,7 +343,7 @@ async function inizializza() {
 
   const sectionEl = document.getElementById("pronostici") || host.closest(".pronostici-section");
   const isCompactMode = sectionEl?.dataset.pronosticiMode === "compact";
-  const isSingleRaceMode = sectionEl?.dataset.pronosticiMode === "single";
+  const isSingleMode = sectionEl?.dataset.pronosticiMode === "single";
   const compactBarEl = document.getElementById("pronostici-compact-bar");
   const drawerEl = document.getElementById("pronostici-drawer");
   const countdownBarEl = document.getElementById("pronostici-countdown-bar");
@@ -352,7 +352,7 @@ async function inizializza() {
   const summaryEl = document.getElementById("pronostici-summary");
   const rulesContentEl = document.getElementById("pronostici-rules-content");
   const filtersEl = document.getElementById("pronostici-filters");
-  if (isSingleRaceMode) {
+  if (isSingleMode) {
     if (summaryEl) summaryEl.hidden = true;
     if (filtersEl) filtersEl.hidden = true;
   }
@@ -727,7 +727,7 @@ async function inizializza() {
     select.value = gara.id;
     select.addEventListener("change", () => {
       selectedRaceId = select.value;
-      if (isSingleRaceMode) {
+      if (isSingleMode) {
         render();
         return;
       }
@@ -758,6 +758,12 @@ async function inizializza() {
   }
 
   function renderSummaryAndFilters(stats) {
+    if (isSingleMode) {
+      summaryEl?.replaceChildren();
+      filtersEl?.replaceChildren();
+      return;
+    }
+
     if (summaryEl) {
       summaryEl.replaceChildren();
       const kpis = [
@@ -876,12 +882,14 @@ async function inizializza() {
       return { gara, res, state, startMs: Date.parse(gara.data_iso) };
     });
 
-    const gareVisibili = isSingleRaceMode
-      ? arricchite.filter((item) => item.gara.id === selectedRaceId)
-      : filtroAttivo === "TUTTE"
-        ? arricchite
-        : arricchite.filter((item) => item.state === filtroAttivo);
-    const visibili = ordinaGare(gareVisibili);
+    const gareDaMostrare = isSingleMode
+      ? arricchite.filter(({ gara }) => gara.id === selectedRaceId)
+      : arricchite;
+    const visibili = ordinaGare(
+      isSingleMode || filtroAttivo === "TUTTE"
+        ? gareDaMostrare
+        : gareDaMostrare.filter((item) => item.state === filtroAttivo)
+    );
 
     host.replaceChildren();
     if (!visibili.length) {
