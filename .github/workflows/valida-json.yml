@@ -1,0 +1,29 @@
+name: Valida risultati F1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/**'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate verified race results
+        run: node scripts/valida-risultati.js

@@ -1,0 +1,39 @@
+name: Aggiorna risultati ufficiali F1
+
+on:
+  schedule:
+    - cron: '30 21 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-results:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch and verify latest race results
+        run: node scripts/aggiorna-risultati-f1.js
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- data/risultati-verificati-2026.json; then
+            echo "Nessun risultato completo da aggiornare"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/risultati-verificati-2026.json
+          git commit -m "chore(data): aggiorna risultati ufficiali F1"
+          git push origin main
