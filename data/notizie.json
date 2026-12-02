@@ -14,6 +14,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Grand_Stand.JPG/1920px-Grand_Stand.JPG",
+      "image_alt": "Tribuna del circuito di Lusail, sede del Gran Premio del Qatar",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
     },
@@ -30,6 +32,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "ferrari",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg/3840px-2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg",
+      "image_alt": "Lewis Hamilton al volante della Ferrari SF-26 durante le qualifiche del Gran Premio di Cina 2026",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
     },
@@ -46,6 +50,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg/3840px-2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg",
+      "image_alt": "George Russell alla guida della Mercedes W17 durante le qualifiche del Gran Premio di Cina 2026",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
     },
@@ -62,6 +68,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "generale",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Title_board_LIS.JPG/1920px-Title_board_LIS.JPG",
+      "image_alt": "Tabellone del Lusail International Circuit in Qatar",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp"
     },
@@ -78,6 +86,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "generale",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FIA_F2_Austria_2026_Nr._15_Dunne_%281%29.jpg/3840px-FIA_F2_Austria_2026_Nr._15_Dunne_%281%29.jpg",
+      "image_alt": "Alexander Dunne alla guida della monoposto Rodin Motorsport numero 15 in Formula 2 in Austria nel 2026",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn"
     },
@@ -94,6 +104,8 @@
       ],
       "tempo_lettura": "3 MIN DI LETTURA",
       "tema": "mercedes",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2026_Bahrain_GP_-_Mercedes_-_Kimi_Antonelli_-_Race.jpg/1920px-2026_Bahrain_GP_-_Mercedes_-_Kimi_Antonelli_-_Race.jpg",
+      "image_alt": "Kimi Antonelli alla guida della Mercedes durante il Gran Premio del Bahrain 2026",
       "fonte_nome": "Formula 1",
       "fonte_url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
     }
