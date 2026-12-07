@@ -167,11 +167,16 @@
       "verificato": true
     },
     "abu-2026": {
-      "podio": [],
-      "poleman": null,
-      "giroVeloce": null,
-      "verificato": false,
-      "nota": "Gara in programma (06 DIC 2026)"
+      "gp_id": "abu-2026",
+      "gp_nome": "Gran Premio di Abu Dhabi",
+      "podio": [
+        "M. Verstappen",
+        "O. Piastri",
+        "A. K. Antonelli"
+      ],
+      "poleman": "I. Hadjar",
+      "giroVeloce": "M. Verstappen",
+      "verificato": true
     }
   }
 }
