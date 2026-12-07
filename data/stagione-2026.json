@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "06 Dicembre 2026",
+  "ultimo_aggiornamento": "07 Dicembre 2026",
   "calendario": [
     {
       "id": "aus-2026",
@@ -215,7 +215,7 @@
       "pilota": "A. K. Antonelli",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 427,
+      "punti": 442,
       "vittorie": 10,
       "podi": 0,
       "pole": 0
@@ -225,8 +225,8 @@
       "pilota": "M. Verstappen",
       "team": "Red Bull",
       "colore": "#3671C6",
-      "punti": 316,
-      "vittorie": 4,
+      "punti": 341,
+      "vittorie": 5,
       "podi": 11,
       "pole": 5
     },
@@ -235,37 +235,37 @@
       "pilota": "G. Russell",
       "team": "Mercedes",
       "colore": "#27F4D2",
-      "punti": 282,
+      "punti": 294,
       "vittorie": 3,
       "podi": 9,
       "pole": 2
     },
     {
       "pos": 4,
-      "pilota": "L. Hamilton",
-      "team": "Ferrari",
-      "colore": "#E80020",
-      "punti": 275,
-      "vittorie": 1,
-      "podi": 10,
-      "pole": 3
-    },
-    {
-      "pos": 5,
       "pilota": "L. Norris",
       "team": "McLaren",
       "colore": "#FF8000",
-      "punti": 274,
+      "punti": 284,
       "vittorie": 3,
       "podi": 8,
       "pole": 2
+    },
+    {
+      "pos": 5,
+      "pilota": "L. Hamilton",
+      "team": "Ferrari",
+      "colore": "#E80020",
+      "punti": 283,
+      "vittorie": 1,
+      "podi": 10,
+      "pole": 3
     },
     {
       "pos": 6,
       "pilota": "C. Leclerc",
       "team": "Ferrari",
       "colore": "#E80020",
-      "punti": 256,
+      "punti": 262,
       "vittorie": 1,
       "podi": 8,
       "pole": 3
@@ -275,7 +275,7 @@
       "pilota": "O. Piastri",
       "team": "McLaren",
       "colore": "#FF8000",
-      "punti": 182,
+      "punti": 200,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
@@ -285,7 +285,7 @@
       "pilota": "I. Hadjar",
       "team": "Red Bull",
       "colore": "#3671C6",
-      "punti": 126,
+      "punti": 130,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
@@ -305,7 +305,7 @@
       "pilota": "P. Gasly",
       "team": "Alpine",
       "colore": "#0093CC",
-      "punti": 52,
+      "punti": 54,
       "vittorie": 0,
       "podi": 0,
       "pole": 0
