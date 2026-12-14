@@ -2,10 +2,35 @@
   "use strict";
 
   var NEWS_URL = "./data/notizie.json";
-  var IMAGE_FALLBACK = "media/f1-image-fallback.svg";
+  var THEME_IMAGES = {
+    ferrari: {
+      src: "Hamilton-Verstappen-e1632491072762.png",
+      alt: "Duello in pista tra Lewis Hamilton e Max Verstappen"
+    },
+    mercedes: {
+      src: "kimi-antonelli-campione-2026.png",
+      alt: "Andrea Kimi Antonelli festeggia il titolo 2026"
+    },
+    redbull: {
+      src: "Max-Verstappen-campione-mondo-f1-1.png",
+      alt: "Max Verstappen con la Red Bull"
+    },
+    mclaren: {
+      src: "formula-1-2023-qatar-sprint_10.png",
+      alt: "Monoposto in azione durante il Gran Premio del Qatar"
+    },
+    generale: {
+      src: "f1_fia_monoposto_2026_regole.png",
+      alt: "Monoposto di Formula 1 secondo il regolamento 2026"
+    }
+  };
   var articles = [];
   var activeCategory = "TUTTE";
   var grid = document.getElementById("news-grid");
+
+  function getThemeAsset(theme) {
+    return THEME_IMAGES[String(theme || "").toLowerCase()] || THEME_IMAGES.generale;
+  }
 
   function createArticleCard(item) {
     if (!/^[1-6]$/.test(String(item.id || ""))) {
@@ -13,6 +38,7 @@
     }
 
     var href = "articolo.html?id=" + encodeURIComponent(item.id);
+    var asset = getThemeAsset(item.tema);
     var card = document.createElement("article");
     card.className = "story-card";
 
@@ -21,14 +47,11 @@
     photoLink.href = href;
 
     var image = document.createElement("img");
-    image.src = String(item.image_url || "");
-    image.alt = String(item.image_alt || "");
+    image.src = item.immagine_url ? String(item.immagine_url) : asset.src;
+    image.alt = item.immagine_alt ? String(item.immagine_alt) : ("Immagine di repertorio: " + asset.alt);
     image.loading = "lazy";
     image.decoding = "async";
-    image.onerror = function () {
-      image.onerror = null;
-      image.src = IMAGE_FALLBACK;
-    };
+    image.style.objectFit = "cover";
     photoLink.appendChild(image);
 
     var copy = document.createElement("div");
