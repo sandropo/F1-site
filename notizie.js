@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  var NEWS_URL = "./data/notizie.json";
-  var THEME_IMAGES = {
+  const NEWS_URL = "./data/notizie.json";
+  const THEME_IMAGES = {
     ferrari: {
       src: "Hamilton-Verstappen-e1632491072762.png",
       alt: "Duello in pista tra Lewis Hamilton e Max Verstappen"
@@ -24,9 +24,9 @@
       alt: "Monoposto di Formula 1 secondo il regolamento 2026"
     }
   };
-  var articles = [];
-  var activeCategory = "TUTTE";
-  var grid = document.getElementById("news-grid");
+  let articles = [];
+  let activeCategory = "TUTTE";
+  const grid = document.getElementById("news-grid");
 
   function getThemeAsset(theme) {
     return THEME_IMAGES[String(theme || "").toLowerCase()] || THEME_IMAGES.generale;
@@ -37,16 +37,16 @@
       throw new Error("ID articolo non valido.");
     }
 
-    var href = "articolo.html?id=" + encodeURIComponent(item.id);
-    var asset = getThemeAsset(item.tema);
-    var card = document.createElement("article");
+    const href = "articolo.html?id=" + encodeURIComponent(item.id);
+    const asset = getThemeAsset(item.tema);
+    const card = document.createElement("article");
     card.className = "story-card";
 
-    var photoLink = document.createElement("a");
+    const photoLink = document.createElement("a");
     photoLink.className = "story-photo";
     photoLink.href = href;
 
-    var image = document.createElement("img");
+    const image = document.createElement("img");
     image.src = item.immagine_url ? String(item.immagine_url) : asset.src;
     image.alt = item.immagine_alt ? String(item.immagine_alt) : ("Immagine di repertorio: " + asset.alt);
     image.loading = "lazy";
@@ -54,23 +54,23 @@
     image.style.objectFit = "cover";
     photoLink.appendChild(image);
 
-    var copy = document.createElement("div");
+    const copy = document.createElement("div");
     copy.className = "story-card-copy";
 
-    var metadata = document.createElement("span");
+    const metadata = document.createElement("span");
     metadata.className = "eyebrow";
     metadata.textContent = String(item.categoria || "NOTIZIE") + " · " + String(item.data || "");
 
-    var heading = document.createElement("h3");
-    var titleLink = document.createElement("a");
+    const heading = document.createElement("h3");
+    const titleLink = document.createElement("a");
     titleLink.href = href;
     titleLink.textContent = String(item.titolo || "");
     heading.appendChild(titleLink);
 
-    var summary = document.createElement("p");
+    const summary = document.createElement("p");
     summary.textContent = String(item.riassunto || "");
 
-    var readingTime = document.createElement("span");
+    const readingTime = document.createElement("span");
     readingTime.className = "news-reading-time";
     readingTime.textContent = String(item.tempo_lettura || "");
 
@@ -80,7 +80,7 @@
   }
 
   function showStatus(message, isError) {
-    var status = document.createElement("p");
+    const status = document.createElement("p");
     status.className = "news-grid-status";
     status.setAttribute("role", isError ? "alert" : "status");
     status.textContent = message;
@@ -88,7 +88,7 @@
   }
 
   function renderArticles() {
-    var visibleArticles = articles.filter(function (article) {
+    const visibleArticles = articles.filter(function (article) {
       return activeCategory === "TUTTE" || article.categoria === activeCategory;
     });
 
@@ -97,7 +97,7 @@
       return;
     }
 
-    var fragment = document.createDocumentFragment();
+    const fragment = document.createDocumentFragment();
     visibleArticles.forEach(function (item) {
       fragment.appendChild(createArticleCard(item));
     });
@@ -109,7 +109,7 @@
       button.addEventListener("click", function () {
         activeCategory = button.getAttribute("data-news-filter");
         document.querySelectorAll("[data-news-filter]").forEach(function (filter) {
-          var isActive = filter === button;
+          const isActive = filter === button;
           filter.classList.toggle("is-active", isActive);
           filter.setAttribute("aria-pressed", String(isActive));
         });
@@ -125,17 +125,17 @@
 
     setupFilters();
     try {
-      var response = await fetch(NEWS_URL, { cache: "no-store" });
+      const response = await fetch(NEWS_URL, { cache: "no-store" });
       if (!response.ok) {
         throw new Error("HTTP " + response.status);
       }
 
-      var payload = await response.json();
+      const payload = await response.json();
       if (!payload || !Array.isArray(payload.articoli) || payload.articoli.length !== 6) {
         throw new Error("Il file notizie deve contenere esattamente sei articoli.");
       }
 
-      var ids = payload.articoli.map(function (article) {
+      const ids = payload.articoli.map(function (article) {
         return String(article.id);
       });
       if (new Set(ids).size !== 6 || ids.some(function (id) { return !/^[1-6]$/.test(id); })) {
@@ -143,7 +143,7 @@
       }
 
       articles = payload.articoli.slice();
-      var updated = document.getElementById("news-update");
+      const updated = document.getElementById("news-update");
       if (updated && payload.ultimo_aggiornamento) {
         updated.textContent = "ULTIMO AGGIORNAMENTO · " + String(payload.ultimo_aggiornamento);
       }

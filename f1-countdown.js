@@ -1,5 +1,5 @@
 (function () {
-  var races = [
+  const races = [
     { name: "Australia", shortName: "GP d'Australia", fp1: "2026-03-06T02:30:00Z", weekendStart: "2026-03-06T00:00:00Z", end: "2026-03-08T23:59:59Z" },
     { name: "Cina", shortName: "GP di Cina", fp1: "2026-03-13T03:30:00Z", weekendStart: "2026-03-13T00:00:00Z", end: "2026-03-15T23:59:59Z" },
     { name: "Giappone", shortName: "GP del Giappone", fp1: "2026-03-27T02:30:00Z", weekendStart: "2026-03-27T00:00:00Z", end: "2026-03-29T23:59:59Z" },
@@ -30,21 +30,21 @@
   }
 
   function update() {
-    var now = new Date();
-    var activeRace = races.find(function (race) {
+    const now = new Date();
+    const activeRace = races.find(function (race) {
       return now >= new Date(race.fp1) && now <= new Date(race.end);
     });
-    var nextRace = races.find(function (race) {
+    const nextRace = races.find(function (race) {
       return now < new Date(race.fp1);
     });
-    var state = activeRace ? "live" : nextRace ? "upcoming" : "complete";
-    var race = activeRace || nextRace || races[races.length - 1];
-    var countdown = document.querySelector("[data-f1-countdown]");
-    var status = document.querySelector("[data-f1-race-status]");
-    var raceName = document.querySelectorAll("[data-f1-race-name]");
-    var dateLabel = document.querySelector("[data-f1-race-date]");
-    var tickerState = document.querySelector("[data-f1-ticker-state]");
-    var tickerName = document.querySelector("[data-f1-ticker-name]");
+    const state = activeRace ? "live" : nextRace ? "upcoming" : "complete";
+    const race = activeRace || nextRace || races[races.length - 1];
+    const countdown = document.querySelector("[data-f1-countdown]");
+    const status = document.querySelector("[data-f1-race-status]");
+    const raceName = document.querySelectorAll("[data-f1-race-name]");
+    const dateLabel = document.querySelector("[data-f1-race-date]");
+    const tickerState = document.querySelector("[data-f1-ticker-state]");
+    const tickerName = document.querySelector("[data-f1-ticker-name]");
 
     raceName.forEach(function (element) {
       element.textContent = race.shortName;
@@ -87,12 +87,12 @@
       return;
     }
 
-    var remaining = Math.max(0, new Date(nextRace.fp1).getTime() - now.getTime());
-    var totalSeconds = Math.floor(remaining / 1000);
-    var days = Math.floor(totalSeconds / 86400);
-    var hours = Math.floor((totalSeconds % 86400) / 3600);
-    var minutes = Math.floor((totalSeconds % 3600) / 60);
-    var seconds = totalSeconds % 60;
+    const remaining = Math.max(0, new Date(nextRace.fp1).getTime() - now.getTime());
+    const totalSeconds = Math.floor(remaining / 1000);
+    const days = Math.floor(totalSeconds / 86400);
+    const hours = Math.floor((totalSeconds % 86400) / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
     countdown.innerHTML = "<div><strong>" + pad(days) + "</strong><span>GIORNI</span></div>" +
       "<div><strong>" + pad(hours) + "</strong><span>ORE</span></div>" +
       "<div><strong>" + pad(minutes) + "</strong><span>MIN</span></div>" +
@@ -100,17 +100,17 @@
   }
 
   function updateCalendarLists(now) {
-    var items = document.querySelectorAll(".calendar-list li[data-race-start][data-race-end]");
+    const items = document.querySelectorAll(".calendar-list li[data-race-start][data-race-end]");
     if (!items.length) return;
-    var nextAssigned = false;
+    let nextAssigned = false;
 
     items.forEach(function (item) {
-      var start = new Date(item.dataset.raceStart);
-      var end = new Date(item.dataset.raceEnd);
-      var meta = item.querySelector("[data-race-meta]");
-      var circuit = item.dataset.raceCircuit || "";
-      var result = item.dataset.raceResult || "";
-      var defaultTag = item.dataset.raceDefault || "In programma";
+      const start = new Date(item.dataset.raceStart);
+      const end = new Date(item.dataset.raceEnd);
+      const meta = item.querySelector("[data-race-meta]");
+      const circuit = item.dataset.raceCircuit || "";
+      const result = item.dataset.raceResult || "";
+      const defaultTag = item.dataset.raceDefault || "In programma";
 
       item.classList.remove("is-completed", "is-live", "is-next");
 
@@ -140,15 +140,15 @@
   }
 
   function updateCalendarTable(now) {
-    var rows = document.querySelectorAll("tr[data-race-round][data-race-start][data-race-end]");
+    const rows = document.querySelectorAll("tr[data-race-round][data-race-start][data-race-end]");
     if (!rows.length) return;
-    var nextAssigned = false;
+    let nextAssigned = false;
 
     rows.forEach(function (row) {
-      var round = row.dataset.raceRound;
-      var start = new Date(row.dataset.raceStart);
-      var end = new Date(row.dataset.raceEnd);
-      var firstCell = row.querySelector("td");
+      const round = row.dataset.raceRound;
+      const start = new Date(row.dataset.raceStart);
+      const end = new Date(row.dataset.raceEnd);
+      const firstCell = row.querySelector("td");
       if (!firstCell) return;
 
       if (now > end) {

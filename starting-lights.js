@@ -1,22 +1,22 @@
 (function () {
-  var root = document.querySelector("[data-lights-game]");
+  const root = document.querySelector("[data-lights-game]");
   if (!root) return;
 
-  var pods = Array.prototype.slice.call(root.querySelectorAll(".light-pod"));
-  var stage = root.querySelector("[data-lights-stage]");
-  var startBtn = root.querySelector("[data-lights-start]");
-  var readout = root.querySelector("[data-lights-readout]");
-  var comparison = root.querySelector("[data-lights-comparison]");
-  var bestEl = root.querySelector("[data-lights-best]");
+  const pods = Array.prototype.slice.call(root.querySelectorAll(".light-pod"));
+  const stage = root.querySelector("[data-lights-stage]");
+  const startBtn = root.querySelector("[data-lights-start]");
+  const readout = root.querySelector("[data-lights-readout]");
+  const comparison = root.querySelector("[data-lights-comparison]");
+  const bestEl = root.querySelector("[data-lights-best]");
 
-  var storageKey = "f1-lights-best-ms";
-  var state = "idle"; // idle | sequence | waiting | go | finished
-  var timers = [];
-  var goTimestamp = 0;
-  var bestMs = null;
+  const storageKey = "f1-lights-best-ms";
+  let state = "idle"; // idle | sequence | waiting | go | finished
+  const timers = [];
+  let goTimestamp = 0;
+  let bestMs = null;
 
   try {
-    var saved = window.localStorage.getItem(storageKey);
+    const saved = window.localStorage.getItem(storageKey);
     if (saved && /^\d+$/.test(saved)) {
       bestMs = parseInt(saved, 10);
       if (bestEl) bestEl.textContent = bestMs + " ms";
@@ -55,12 +55,12 @@
     resetFeedback("Attendi lo spegnimento…", "Premi Spazio o clicca sul riquadro appena le 5 luci si spengono.");
 
     pods.forEach(function (_, index) {
-      var t = window.setTimeout(function () {
+      const t = window.setTimeout(function () {
         setLightsCount(index + 1);
         if (index === pods.length - 1) {
           state = "waiting";
-          var randomDelay = 200 + Math.floor(Math.random() * 2800);
-          var offTimer = window.setTimeout(function () {
+          const randomDelay = 200 + Math.floor(Math.random() * 2800);
+          const offTimer = window.setTimeout(function () {
             setLightsCount(0);
             state = "go";
             goTimestamp = performance.now();
@@ -95,7 +95,7 @@
     }
 
     if (state === "go") {
-      var reaction = Math.max(1, Math.round(performance.now() - goTimestamp));
+      const reaction = Math.max(1, Math.round(performance.now() - goTimestamp));
       state = "finished";
       stage.classList.remove("is-go");
       readout.textContent = reaction + " ms";
@@ -103,7 +103,7 @@
         readout.classList.add("is-fast");
       }
 
-      var diff = reaction - 200;
+      const diff = reaction - 200;
       if (comparison) {
         if (reaction < 180) {
           comparison.textContent = "Riflessi da pole position! (" + Math.abs(diff) + " ms più rapido della media piloti F1 ~200 ms)";
