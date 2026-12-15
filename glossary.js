@@ -1,28 +1,28 @@
 (function () {
-  var terms = document.querySelectorAll(".glossary-term[data-definition]");
+  const terms = document.querySelectorAll(".glossary-term[data-definition]");
   if (!terms.length) return;
 
-  var popover = document.createElement("div");
+  const popover = document.createElement("div");
   popover.className = "glossary-popover";
   popover.setAttribute("role", "tooltip");
   popover.hidden = true;
 
-  var titleEl = document.createElement("strong");
-  var bodyEl = document.createElement("span");
+  const titleEl = document.createElement("strong");
+  const bodyEl = document.createElement("span");
   popover.append(titleEl, bodyEl);
   document.body.appendChild(popover);
 
-  var activeTerm = null;
+  let activeTerm = null;
 
   function positionPopover(term) {
-    var rect = term.getBoundingClientRect();
-    var popRect = popover.getBoundingClientRect();
-    var left = rect.left + window.scrollX + rect.width / 2 - popRect.width / 2;
-    var minLeft = window.scrollX + 12;
-    var maxLeft = window.scrollX + document.documentElement.clientWidth - popRect.width - 12;
+    const rect = term.getBoundingClientRect();
+    const popRect = popover.getBoundingClientRect();
+    let left = rect.left + window.scrollX + rect.width / 2 - popRect.width / 2;
+    const minLeft = window.scrollX + 12;
+    const maxLeft = window.scrollX + document.documentElement.clientWidth - popRect.width - 12;
     left = Math.max(minLeft, Math.min(left, maxLeft));
 
-    var top = rect.top + window.scrollY - popRect.height - 10;
+    let top = rect.top + window.scrollY - popRect.height - 10;
     if (top < window.scrollY + 12) {
       top = rect.bottom + window.scrollY + 10;
     }

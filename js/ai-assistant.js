@@ -1,13 +1,13 @@
 (function () {
   "use strict";
 
-  var VOICEFLOW_URL = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
-  var ROOT_ATTRIBUTE = "data-parco-chiuso-ai-assistant";
-  var STYLE_ID = "parco-chiuso-ai-assistant-style";
-  var MODULE_FLAG = "__parcoChiusoAiAssistantModule";
-  var CHAT_FLAG = "__parcoChiusoAiAssistantLoaded";
-  var currentScript = document.currentScript;
-  var stylesUrl = currentScript
+  const VOICEFLOW_URL = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
+  const ROOT_ATTRIBUTE = "data-parco-chiuso-ai-assistant";
+  const STYLE_ID = "parco-chiuso-ai-assistant-style";
+  const MODULE_FLAG = "__parcoChiusoAiAssistantModule";
+  const CHAT_FLAG = "__parcoChiusoAiAssistantLoaded";
+  const currentScript = document.currentScript;
+  const stylesUrl = currentScript
     ? new URL("../css/ai-assistant.css", currentScript.src).href
     : new URL("css/ai-assistant.css", document.baseURI).href;
 
@@ -39,7 +39,7 @@
         if (shadowRoot.querySelector("#" + STYLE_ID)) {
           return;
         }
-        var style = document.createElement("style");
+        const style = document.createElement("style");
         style.id = STYLE_ID;
         style.textContent = cssText;
         shadowRoot.appendChild(style);
@@ -51,17 +51,17 @@
   }
 
   function brandLauncher() {
-    var attempts = 0;
-    var maxAttempts = 40;
-    var observer;
+    let attempts = 0;
+    const maxAttempts = 40;
+    let observer;
 
     function applyBranding() {
-      var shadowRoot = getShadowRoot();
+      const shadowRoot = getShadowRoot();
       if (!shadowRoot) {
         return false;
       }
 
-      var host = shadowRoot.host;
+      const host = shadowRoot.host;
       if (host) {
         host.setAttribute(ROOT_ATTRIBUTE, "true");
         if (document.body.classList.contains("home-page")) {
@@ -70,12 +70,12 @@
       }
       installStyles(shadowRoot);
 
-      var launcher = shadowRoot.querySelector(".vfrc-launcher");
+      const launcher = shadowRoot.querySelector(".vfrc-launcher");
       if (!launcher) {
         return false;
       }
 
-      var image = shadowRoot.querySelector(".vfrc-launcher--media img");
+      const image = shadowRoot.querySelector(".vfrc-launcher--media img");
       if (image) {
         image.src = new URL("f1_logo.png", document.baseURI).href;
         image.alt = "Parco Chiuso";
@@ -132,11 +132,11 @@
       return;
     }
 
-    var chat = window.voiceflow && window.voiceflow.chat;
+    const chat = window.voiceflow && window.voiceflow.chat;
     if (chat && typeof chat.close === "function") {
       chat.close();
-      var shadowRoot = getShadowRoot();
-      var launcher = shadowRoot && shadowRoot.querySelector(".vfrc-launcher");
+      const shadowRoot = getShadowRoot();
+      const launcher = shadowRoot && shadowRoot.querySelector(".vfrc-launcher");
       if (launcher) {
         launcher.focus();
       }
@@ -155,7 +155,7 @@
       return;
     }
 
-    var existingScript = document.querySelector('script[src="' + VOICEFLOW_URL + '"]');
+    const existingScript = document.querySelector('script[src="' + VOICEFLOW_URL + '"]');
     if (existingScript) {
       existingScript.addEventListener("load", startVoiceflow, { once: true });
       existingScript.addEventListener("error", function () {
@@ -167,7 +167,7 @@
       return;
     }
 
-    var script = document.createElement("script");
+    const script = document.createElement("script");
     script.src = VOICEFLOW_URL;
     script.type = "text/javascript";
     script.onload = startVoiceflow;

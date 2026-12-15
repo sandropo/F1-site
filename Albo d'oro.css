@@ -64,7 +64,7 @@ header h1 {
 }
 
 /* ── Navigation Menu (glassmorphism pill) ── */
-menu {
+nav[aria-label="Menu principale"] {
   margin: 10px 0 15px 0;
   padding: 0;
   background: rgba(15, 15, 15, 0.85);
@@ -79,7 +79,7 @@ menu {
   box-shadow: 0 4px 18px rgba(0,0,0,0.4);
 }
 
-menu ul {
+nav[aria-label="Menu principale"] ul {
   list-style-type: none;
   margin: 0;
   padding: 4px;
@@ -91,14 +91,14 @@ menu ul {
   background-color: transparent;
 }
 
-menu li {
+nav[aria-label="Menu principale"] li {
   margin: 0;
   padding: 0;
   float: none;
 }
 
-menu .btn,
-menu .btn2 {
+nav[aria-label="Menu principale"] .btn,
+nav[aria-label="Menu principale"] .btn2 {
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 20px;
   height: 2.8em;
@@ -117,15 +117,15 @@ menu .btn2 {
   list-style-type: none;
 }
 
-menu .btn:hover,
-menu .btn2:hover {
+nav[aria-label="Menu principale"] .btn:hover,
+nav[aria-label="Menu principale"] .btn2:hover {
   background-color: #ffffff;
   border-color: #ffffff;
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
-menu ul li a {
+nav[aria-label="Menu principale"] ul li a {
   display: flex;
   text-align: center;
   padding: 8px 14px;
@@ -139,24 +139,24 @@ menu ul li a {
   transition: color 0.25s ease;
 }
 
-menu .btn:hover a,
-menu .btn2:hover a {
+nav[aria-label="Menu principale"] .btn:hover,
+nav[aria-label="Menu principale"] .btn2:hover {
   color: #CC0000;
   font-weight: bold;
 }
 
-menu a:hover {
+nav[aria-label="Menu principale"] a:hover {
   background-color: transparent;
   color: #CC0000;
 }
 
-menu .btn.active,
-menu .btn2.active {
+nav[aria-label="Menu principale"] .btn.active,
+nav[aria-label="Menu principale"] .btn2.active {
   background-color: #ffffff;
 }
 
-menu .btn.active a,
-menu .btn2.active a {
+nav[aria-label="Menu principale"] .btn.active,
+nav[aria-label="Menu principale"] .btn2.active {
   color: #CC0000;
   font-weight: bold;
 }
@@ -455,13 +455,13 @@ footer a:hover {
 
 /* ── Responsive — Mobile (≤400px) ── */
 @media screen and (max-width: 400px) {
-  menu ul li a {
+  nav[aria-label="Menu principale"] ul li a {
     float: none;
     width: 100%;
   }
 
-  menu .btn,
-  menu .btn2 {
+  nav[aria-label="Menu principale"] .btn,
+  nav[aria-label="Menu principale"] .btn2 {
     font-size: 12px;
     width: 48%;
   }

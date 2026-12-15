@@ -1,6 +1,6 @@
 (function () {
-  var storageKey = "f1-site-theme";
-  var storedTheme;
+  const storageKey = "f1-site-theme";
+  let storedTheme;
 
   try {
     storedTheme = window.localStorage.getItem(storageKey);
@@ -11,20 +11,20 @@
     console.warn("Theme preference cannot be saved in this browser context.");
   }
 
-  var defaultTheme = new Date().getHours() >= 18 ? "dark" : "light";
+  const defaultTheme = new Date().getHours() >= 18 ? "dark" : "light";
   document.documentElement.dataset.theme =
     storedTheme === "light" || storedTheme === "dark" ? storedTheme : defaultTheme;
 
   function addThemeSwitch() {
-    var header = document.querySelector("header");
+    const header = document.querySelector("header");
     if (!header) {
       console.error("Unable to add the theme switch: page header not found.");
       return;
     }
 
-    var button = document.createElement("button");
-    var label = document.createElement("span");
-    var track = document.createElement("span");
+    const button = document.createElement("button");
+    const label = document.createElement("span");
+    const track = document.createElement("span");
     button.className = "theme-switch";
     button.type = "button";
     button.setAttribute("role", "switch");
@@ -41,7 +41,7 @@
 
     updateSwitch(document.documentElement.dataset.theme);
     button.addEventListener("click", function () {
-      var theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
       updateSwitch(theme);
       try {
         window.localStorage.setItem(storageKey, theme);
@@ -57,12 +57,12 @@
   }
 
   function addNavigationToggle() {
-    var menu = document.querySelector("menu");
+    const menu = document.querySelector('nav[aria-label="Menu principale"]');
     if (!menu) {
       return;
     }
 
-    var navigation = menu.querySelector("ul");
+    const navigation = menu.querySelector("ul");
     if (!navigation) {
       console.error("Unable to add the navigation toggle: navigation list not found.");
       return;
@@ -72,7 +72,7 @@
       navigation.id = "primary-navigation";
     }
 
-    var button = menu.querySelector(".menu-toggle");
+    let button = menu.querySelector(".menu-toggle");
     if (!button) {
       button = document.createElement("button");
       button.className = "menu-toggle";
@@ -93,23 +93,23 @@
     button.setAttribute("aria-expanded", "false");
     menu.classList.add("is-collapsible");
     button.addEventListener("click", function () {
-      var isOpen = menu.classList.toggle("is-open");
+      const isOpen = menu.classList.toggle("is-open");
       button.setAttribute("aria-expanded", String(isOpen));
     });
   }
 
   function highlightCurrentNavigationLink() {
-    var menu = document.querySelector("menu");
+    const menu = document.querySelector('nav[aria-label="Menu principale"]');
     if (!menu) {
       return;
     }
 
-    var currentPath = decodeURIComponent(window.location.pathname).toLowerCase();
-    var links = menu.querySelectorAll("a[href]");
-    var currentLink = null;
+    const currentPath = decodeURIComponent(window.location.pathname).toLowerCase();
+    const links = menu.querySelectorAll("a[href]");
+    let currentLink = null;
 
     links.forEach(function (link) {
-      var linkPath = decodeURIComponent(new URL(link.href, window.location.href).pathname).toLowerCase();
+      const linkPath = decodeURIComponent(new URL(link.href, window.location.href).pathname).toLowerCase();
       if (linkPath === currentPath) {
         currentLink = link;
       }
@@ -124,7 +124,7 @@
     }
 
     if (currentLink) {
-      var button = currentLink.closest("button");
+      const button = currentLink.closest(".btn, .btn2");
       if (button) {
         button.classList.add("active");
       }

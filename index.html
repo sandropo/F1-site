@@ -26,7 +26,7 @@
         <span class="fan-badge">FAN BLOG NON UFFICIALE</span>
     </header>
 
-    <menu class="home-menu">
+    <nav aria-label="Menu principale" class="home-menu">
         <button class="menu-toggle" type="button" aria-label="Menu di navigazione" aria-controls="primary-navigation" aria-expanded="false">
             <span aria-hidden="true"></span>
             <span aria-hidden="true"></span>
@@ -43,7 +43,7 @@
             <li><a href="Quando%20nasce.html">Quando nasce</a></li>
             <li><a href="Formule%20minori.html">Formule minori</a></li>
         </ul>
-    </menu>
+    </nav>
 
     <div class="race-ticker" aria-label="Prossimo appuntamento">
         <span class="ticker-live" data-f1-ticker-state>PROSSIMO APPUNTAMENTO</span>
@@ -53,7 +53,7 @@
         <span>Calendario 2026</span>
     </div>
 
-    <main class="home-content">
+    <main id="main-content" class="home-content">
         <section class="lead-grid" id="notizie" aria-label="In primo piano">
             <article class="lead-story">
                 <img id="hero-img" class="lead-image" src="https://upload.wikimedia.org/wikipedia/commons/f/f6/North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg" alt="Il circuito di Yas Marina ad Abu Dhabi, sede del Gran Premio finale della stagione 2026" style="object-fit: cover;">
@@ -335,9 +335,9 @@
         </div>
     </footer>
     <script type="module" src="wheel3d.js"></script>
-    <script src="f1-countdown.js"></script>
-    <script src="starting-lights.js"></script>
-    <script src="glossary.js"></script>
+    <script src="f1-countdown.js" defer></script>
+    <script src="starting-lights.js" defer></script>
+    <script src="glossary.js" defer></script>
     <script src="stagione.js" defer></script>
     <script src="pronostici.js" defer></script>
     <script src="redazione.js" defer></script>
